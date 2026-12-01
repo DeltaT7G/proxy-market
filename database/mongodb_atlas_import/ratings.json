@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+      "rating": {
+        "$numberInt": "5"
+      },
+      "comentario": "Excelente herramienta e instalación impecable cumpliendo la norma eléctrica.",
+      "nombreCliente": "Carlos Gómez",
+      "pubId": "-OoTaWWlIZtmQbeuaBCg",
+      "folioTicketSql": "PRX-TKT-20261015-0001",
+      "timestamp": 1760540000000
+    }
+  }
+]

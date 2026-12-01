@@ -1,0 +1,15 @@
+[
+  {
+    "_id": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+    "-OoTbXXlJAmkQceuaFDh": {
+      "titulo": "Instalación Eléctrica Residencial Certificada",
+      "tipoTrabajo": "Electricidad",
+      "precio": {
+        "$numberDouble": "450"
+      },
+      "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+      "fecha": "2026-10-15T11:30:00.000Z",
+      "folioTicketSql": "PRX-TKT-20261015-0001"
+    }
+  }
+]

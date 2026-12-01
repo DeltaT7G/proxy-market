@@ -12,5 +12,6 @@ ProyectoF2_ProxyMarket.pdf
 *.sqlite-wal
 *.log
 .phpunit.result.cache
-node_modules
-vendor
+/node_modules
+/vendor
+!/assets/vendor

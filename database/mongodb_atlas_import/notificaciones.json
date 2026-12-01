@@ -1,0 +1,13 @@
+[
+  {
+    "_id": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "notif_seed_001": {
+      "tipo": "compra",
+      "mensaje": "Nueva orden registrada en ProxyMarket (Folio PRX-TKT-20261015-0001).",
+      "link": "Historial.php",
+      "leido": false,
+      "fecha": "2026-10-15T11:30:05.000Z",
+      "timestamp": 1760527805000
+    }
+  }
+]

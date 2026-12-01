@@ -18,8 +18,9 @@ tmp/
 # Espejos locales en tiempo de ejecución (no son la base en la nube)
 .agents/
 
-# Dependencias externas / SO
-vendor/
-node_modules/
+# Dependencias externas en raíz / SO (NO ignorar assets/vendor/ usado por el frontend)
+/vendor/
+!/assets/vendor/
+/node_modules/
 .DS_Store
 Thumbs.db

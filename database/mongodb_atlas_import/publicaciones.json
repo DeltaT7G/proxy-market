@@ -1,0 +1,255 @@
+[
+  {
+    "_id": "-OoTaWWlIZtmQbeuaBCg",
+    "codigo_publicacion": "-OoTaWWlIZtmQbeuaBCg",
+    "titulo": "Taladro Inalámbrico 20V Profesional",
+    "tipo": "producto",
+    "categoria": "Herramientas",
+    "tipoTrabajo": "Herramientas",
+    "precio": {
+      "$numberDouble": "899.5"
+    },
+    "stock": {
+      "$numberInt": "15"
+    },
+    "disponible": true,
+    "id_proveedor_sql": {
+      "$numberInt": "2"
+    },
+    "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "uid_proveedor_legacy": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "descripcion": "Taladro percutor atornillador inalámbrico de 20V con 2 baterías de litio, cargador rápido y maletín de uso rudo.",
+    "horario": "Lunes a Sábado 9:00 - 18:00",
+    "horario_atencion": "Lunes a Sábado 9:00 - 18:00",
+    "imagen": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80",
+    "status": "active",
+    "estado": "active",
+    "visitas": {
+      "$numberInt": "58"
+    },
+    "etiquetas": [
+      "taladro",
+      "inalámbrico",
+      "20V",
+      "percutor",
+      "batería litio"
+    ],
+    "ubicacion_cobertura": {
+      "municipio": "Tulancingo de Bravo",
+      "estado": "Hidalgo",
+      "radio_cobertura_km": {
+        "$numberInt": "40"
+      },
+      "modalidad": "hibrido"
+    },
+    "atributos_especificos": {
+      "marca": "DeWalt Industrial",
+      "modelo": "DCD778-20V",
+      "voltaje": "20V MAX",
+      "rpm_max": {
+        "$numberInt": "1750"
+      },
+      "incluye_baterias": {
+        "$numberInt": "2"
+      },
+      "garantia_meses": {
+        "$numberInt": "24"
+      }
+    },
+    "galeria_multimedia": [
+      {
+        "url": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80",
+        "es_principal": true
+      }
+    ],
+    "fechaCreacion": "2026-10-12T07:50:22.000Z",
+    "fecha_creacion": {
+      "$date": "2026-10-12T07:50:22.000Z"
+    }
+  },
+  {
+    "_id": "-OoTbXXlJAmkQceuaFDh",
+    "codigo_publicacion": "-OoTbXXlJAmkQceuaFDh",
+    "titulo": "Instalación Eléctrica Residencial Certificada",
+    "tipo": "servicio",
+    "categoria": "Electricidad",
+    "tipoTrabajo": "Electricidad",
+    "precio": {
+      "$numberDouble": "450"
+    },
+    "stock": {
+      "$numberInt": "1"
+    },
+    "disponible": true,
+    "id_proveedor_sql": {
+      "$numberInt": "2"
+    },
+    "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "uid_proveedor_legacy": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "descripcion": "Diagnóstico de carga, cableado estructurado, centros de carga y balanceo de fases bajo norma NOM-001-SEDE.",
+    "horario": "Lunes a Viernes 8:00 - 19:00",
+    "horario_atencion": "Lunes a Viernes 8:00 - 19:00",
+    "imagen": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=800&q=80",
+    "status": "active",
+    "estado": "active",
+    "visitas": {
+      "$numberInt": "94"
+    },
+    "etiquetas": [
+      "electricista",
+      "NOM-001",
+      "centros de carga",
+      "residencial"
+    ],
+    "ubicacion_cobertura": {
+      "municipio": "Tulancingo de Bravo",
+      "estado": "Hidalgo",
+      "radio_cobertura_km": {
+        "$numberInt": "35"
+      },
+      "modalidad": "domicilio"
+    },
+    "atributos_especificos": {
+      "norma_cumplimiento": "NOM-001-SEDE-2012",
+      "tiempo_respuesta_horas": {
+        "$numberInt": "2"
+      },
+      "incluye_diagnostico_termografico": true,
+      "garantia_mano_obra_dias": {
+        "$numberInt": "90"
+      }
+    },
+    "galeria_multimedia": [
+      {
+        "url": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=800&q=80",
+        "es_principal": true
+      }
+    ],
+    "fechaCreacion": "2026-10-14T09:15:00.000Z",
+    "fecha_creacion": {
+      "$date": "2026-10-14T09:15:00.000Z"
+    }
+  },
+  {
+    "_id": "-OoThDDlPFnmQieuaQRr",
+    "codigo_publicacion": "-OoThDDlPFnmQieuaQRr",
+    "titulo": "Cámara de Seguridad WiFi Exterior 1080p con Visión Nocturna",
+    "tipo": "producto",
+    "categoria": "Seguridad",
+    "tipoTrabajo": "Seguridad",
+    "precio": {
+      "$numberDouble": "720"
+    },
+    "stock": {
+      "$numberInt": "8"
+    },
+    "disponible": true,
+    "id_proveedor_sql": {
+      "$numberInt": "2"
+    },
+    "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "uid_proveedor_legacy": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+    "descripcion": "Cámara IP motorizada PTZ con protección IP66 contra lluvia, detección humana por IA y audio bidireccional.",
+    "horario": "Envíos Lunes a Sábado",
+    "horario_atencion": "Envíos Lunes a Sábado",
+    "imagen": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80",
+    "status": "active",
+    "estado": "active",
+    "visitas": {
+      "$numberInt": "41"
+    },
+    "etiquetas": [
+      "CCTV",
+      "WiFi",
+      "IP66",
+      "seguridad",
+      "visión nocturna"
+    ],
+    "ubicacion_cobertura": {
+      "municipio": "Pachuca de Soto",
+      "estado": "Hidalgo",
+      "radio_cobertura_km": {
+        "$numberInt": "100"
+      },
+      "modalidad": "envio_nacional"
+    },
+    "atributos_especificos": {
+      "resolucion": "1920x1080 Full HD",
+      "proteccion_intemperie": "IP66",
+      "almacenamiento_microsd_gb": {
+        "$numberInt": "128"
+      },
+      "conectividad": "WiFi 2.4GHz + Ethernet RJ45"
+    },
+    "galeria_multimedia": [
+      {
+        "url": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=800&q=80",
+        "es_principal": true
+      }
+    ],
+    "fechaCreacion": "2026-10-16T12:30:00.000Z",
+    "fecha_creacion": {
+      "$date": "2026-10-16T12:30:00.000Z"
+    }
+  },
+  {
+    "_id": "-OoTfBBlNDmkQgeuaMNn",
+    "codigo_publicacion": "-OoTfBBlNDmkQgeuaMNn",
+    "titulo": "Mantenimiento Preventivo de Aire Acondicionado",
+    "tipo": "servicio",
+    "categoria": "Mantenimiento",
+    "tipoTrabajo": "Mantenimiento",
+    "precio": {
+      "$numberDouble": "550"
+    },
+    "stock": {
+      "$numberInt": "1"
+    },
+    "disponible": true,
+    "id_proveedor_sql": {
+      "$numberInt": "3"
+    },
+    "uidProveedor": "bKM3Y7h3iUdURpS70iMSzfI7uUO2",
+    "uid_proveedor_legacy": "bKM3Y7h3iUdURpS70iMSzfI7uUO2",
+    "descripcion": "Lavado a presión de serpentines, revisión de gas refrigerante R410A, limpieza de drenaje y sanitización.",
+    "horario": "Lunes a Sábado 9:00 - 17:00",
+    "horario_atencion": "Lunes a Sábado 9:00 - 17:00",
+    "imagen": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
+    "status": "active",
+    "estado": "active",
+    "visitas": {
+      "$numberInt": "37"
+    },
+    "etiquetas": [
+      "minisplit",
+      "HVAC",
+      "refrigeración",
+      "mantenimiento"
+    ],
+    "ubicacion_cobertura": {
+      "municipio": "Pachuca de Soto",
+      "estado": "Hidalgo",
+      "radio_cobertura_km": {
+        "$numberInt": "50"
+      },
+      "modalidad": "domicilio"
+    },
+    "atributos_especificos": {
+      "capacidad_soportada": "1 a 3 Toneladas",
+      "gas_revision": "R410A / R32",
+      "duracion_estimada_min": {
+        "$numberInt": "75"
+      }
+    },
+    "galeria_multimedia": [
+      {
+        "url": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
+        "es_principal": true
+      }
+    ],
+    "fechaCreacion": "2026-10-18T14:00:00.000Z",
+    "fecha_creacion": {
+      "$date": "2026-10-18T14:00:00.000Z"
+    }
+  }
+]
