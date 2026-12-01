@@ -1,0 +1,672 @@
+{
+    "chat_-OoTbXXlJAmkQceuaFDh_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+        "msg_001": {
+            "texto": "Hola Ing. Roberto, solicité el servicio de instalación eléctrica residencial.",
+            "remitente": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "nombre": "Carlos Hernández",
+            "fecha": "2026-04-16T10:31:00.000Z"
+        },
+        "msg_002": {
+            "texto": "¡Con gusto Carlos! Ya acepté tu solicitud. Puedo acudir mañana a las 10:00 AM.",
+            "remitente": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "nombre": "Roberto Méndez",
+            "fecha": "2026-04-16T10:35:00.000Z"
+        }
+    },
+    "chat_-OoTiEElQGomRjeuaSTs_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+        "msg_001": {
+            "texto": "Buenas tardes Laura, ¿tienen disponibilidad hoy para revisión de bomba presurizadora?",
+            "remitente": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "nombre": "Carlos Hernández",
+            "fecha": "2026-04-18T11:46:00.000Z"
+        },
+        "msg_002": {
+            "texto": "Hola Carlos, sí claro, pasamos a tu domicilio a las 16:00 hrs.",
+            "remitente": "bKM3Y7h3iUdURpS70iMSzfI7uUO2",
+            "nombre": "Laura Gómez",
+            "fecha": "2026-04-18T11:50:00.000Z"
+        }
+    },
+    "chat_-OoTaWWlIZtmQbeuaBCg_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op17Xg949pHgzX770rR": {
+            "fecha": "2026-03-31T04:23:50.568Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-Oq-Zgdw_JcaiZdcN3b-": {
+            "fecha": "2026-04-12T07:23:16.906Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola buas tardes!"
+        },
+        "-Oq7H2AOyWeS6G37md1H": {
+            "fecha": "2026-04-13T19:18:32.428Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        }
+    },
+    "chat_-OobGPkqi6TB2NYsNwbP_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op17a6xv6o67uXCJKUl": {
+            "fecha": "2026-03-31T04:24:04.636Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "tex"
+        },
+        "-Op17crYHWoPnpMhXksk": {
+            "fecha": "2026-03-31T04:24:15.874Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        }
+    },
+    "chat_-OobGPkqi6TB2NYsNwbP_v2zVoh3wxwQyYb5Kbs27oVmb8L12": {
+        "-Op17UNT8djvDxODUT6g": {
+            "fecha": "2026-03-31T04:23:37.020Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-Op17dpJw_Zlpfq2BRUI": {
+            "fecha": "2026-03-31T04:24:19.827Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "ho"
+        },
+        "-Op17h523XBly2DVUJa4": {
+            "fecha": "2026-03-31T04:24:33.185Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "jo"
+        }
+    },
+    "chat_-Op0rx2JE-TJ6x3RQdgs_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op0zh6MhnLlwwzDO-Mv": {
+            "fecha": "2026-03-31T03:45:13.987Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hol"
+        },
+        "-Op0zksnLuQd7VRlASMs": {
+            "fecha": "2026-03-31T03:45:29.439Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hol"
+        },
+        "-Op11FkLzwuP5R0dVd0Y": {
+            "fecha": "2026-03-31T03:56:24.266Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "ho"
+        },
+        "-Op11PQLRrP4KnJKQtvx": {
+            "fecha": "2026-03-31T03:57:03.869Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola"
+        },
+        "-Op11PsItTrA5Kcx6dh3": {
+            "fecha": "2026-03-31T03:57:05.723Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola"
+        },
+        "-Op17g7cm-Qz0R5L-cnX": {
+            "fecha": "2026-03-31T04:24:29.255Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hh}"
+        },
+        "-Op17mC4Uq2ODB0Y5J9A": {
+            "fecha": "2026-03-31T04:24:54.221Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-Op17r9KneGHZA5F__UI": {
+            "fecha": "2026-03-31T04:25:14.419Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hol"
+        },
+        "-Op17rVF7PzElQ5e9akz": {
+            "fecha": "2026-03-31T04:25:15.821Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "a"
+        },
+        "-Op18lzAlb7_WPYE2ZYx": {
+            "fecha": "2026-03-31T04:29:15.441Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "ho"
+        },
+        "-Op18rFxnc41cd-IYKPy": {
+            "fecha": "2026-03-31T04:29:36.989Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "ho"
+        }
+    },
+    "chat_-Op0rx2JE-TJ6x3RQdgs_ryM6ZL9UlPbZoQ9GThLfHXiA7fG3": {
+        "-Op11XmDMLX9CQc97nLL": {
+            "fecha": "2026-03-31T03:57:38.101Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hol"
+        }
+    },
+    "chat_-Op18JtTBhbFTSyqV8V2_3ZkH4RDyldZowIiR89bUpyPQVoY2": {
+        "-Op1AiyYNHn-TXh1mP_S": {
+            "fecha": "2026-03-31T04:37:47.773Z",
+            "nombre": "Tú",
+            "remitente": "3ZkH4RDyldZowIiR89bUpyPQVoY2",
+            "texto": "eyza tirate a la pista"
+        },
+        "-Op1B27p0WksIOXzRADR": {
+            "fecha": "2026-03-31T04:39:09.899Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "Que esta noche voy a hacer que todas se me desvistan"
+        },
+        "-Op1BZzJ0tzBAOfxjEXW": {
+            "fecha": "2026-03-31T04:41:28.556Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "h"
+        },
+        "-Op1D0q5IxbMiMlq-pMI": {
+            "fecha": "2026-03-31T04:47:48.898Z",
+            "nombre": "Tú",
+            "remitente": "3ZkH4RDyldZowIiR89bUpyPQVoY2",
+            "texto": "hi"
+        }
+    },
+    "chat_-Op18JtTBhbFTSyqV8V2_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op18XSjxuOAf-jDjdCq": {
+            "fecha": "2026-03-31T04:28:11.792Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola"
+        },
+        "-Op18c9AfQG1qoSU09iS": {
+            "fecha": "2026-03-31T04:28:35.184Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "Hola"
+        },
+        "-Op1cgk6xWNlZvXieYoJ": {
+            "fecha": "2026-03-31T06:44:21.466Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-Op1uJ3dXel_lW1Xuhgc": {
+            "fecha": "2026-03-31T08:01:17.838Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-Op1uTI8CGDf0nVvsMhA": {
+            "fecha": "2026-03-31T08:01:55.640Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Vamo a la sp"
+        },
+        "-Op1u_5rHVCCrEYdIkoG": {
+            "fecha": "2026-03-31T08:02:27.638Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "No lo se hermano"
+        },
+        "-Op1ue2Zn6ydOLSkgF7N": {
+            "fecha": "2026-03-31T08:02:43.806Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Por, pasa algo?"
+        },
+        "-Op1ujThJUNM1DT7adCp": {
+            "fecha": "2026-03-31T08:03:10.125Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "No nada jsja"
+        },
+        "-Op1ulQ4Ucs4gon6EgKZ": {
+            "fecha": "2026-03-31T08:03:14.004Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Buenp"
+        },
+        "-Op494OGXcGXnrlxdm6z": {
+            "fecha": "2026-03-31T18:29:10.968Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        }
+    },
+    "chat_-Op1AX_ITtYgxllN9z25_3ZkH4RDyldZowIiR89bUpyPQVoY2": {
+        "-Op1CWV0t51dhQz0fulD": {
+            "fecha": "2026-03-31T04:45:36.418Z",
+            "nombre": "Tú",
+            "remitente": "3ZkH4RDyldZowIiR89bUpyPQVoY2",
+            "texto": "ho"
+        }
+    },
+    "chat_-Op1AX_ITtYgxllN9z25_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op1uHMPom354a1aeU5M": {
+            "fecha": "2026-03-31T08:01:06.480Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        }
+    },
+    "chat_-Op1AX_ITtYgxllN9z25_WSiANv5PBrOS312z1czvJoLbHSf1": {
+        "-Oq7FFCC0KR7lxhDUsld": {
+            "fecha": "2026-04-13T19:10:55.296Z",
+            "nombre": "Tú",
+            "remitente": "WSiANv5PBrOS312z1czvJoLbHSf1",
+            "texto": "Vete alv"
+        }
+    },
+    "chat_-Opv4MytqoASXqIKll0d_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Opv4X4dNHx7NGHXLp8h": {
+            "fecha": "2026-04-11T05:49:01.221Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola me gustaria solicitar su servicio"
+        },
+        "-Opv4kGAEYQ9ylUJLxMT": {
+            "fecha": "2026-04-11T05:49:59.301Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola con gusto"
+        },
+        "-Oq79sImMxJs0B0wWW0B": {
+            "fecha": "2026-04-13T18:46:48.446Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola quiero"
+        }
+    },
+    "chat_-Opv4MytqoASXqIKll0d_WSiANv5PBrOS312z1czvJoLbHSf1": {
+        "-Oq7EiQqvi5daP9G6BB9": {
+            "fecha": "2026-04-13T19:08:36.997Z",
+            "nombre": "Tú",
+            "remitente": "WSiANv5PBrOS312z1czvJoLbHSf1",
+            "texto": "Hola"
+        },
+        "-Oq7ExW6jg6z-vra4PLT": {
+            "fecha": "2026-04-13T19:09:38.848Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "Hola rulo"
+        },
+        "-Oq7F1qqsWqrsEoBdJZU": {
+            "fecha": "2026-04-13T19:10:00.641Z",
+            "nombre": "Tú",
+            "remitente": "WSiANv5PBrOS312z1czvJoLbHSf1",
+            "texto": "Pagina de mrda"
+        }
+    },
+    "chat_-Oq-6d0TfSHpyIyBbzZo_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq-Y_7x15e0PHjMLg0K": {
+            "fecha": "2026-04-12T07:18:23.984Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola!"
+        }
+    },
+    "chat_-Oq-X0PjACxIbcaXBXhM_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq-dzoA6WLtwnXWCjOD": {
+            "fecha": "2026-04-12T07:46:26.091Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola cuanto peso cuesta"
+        },
+        "-Oq-f0kV9uYCnHDV5ZNb": {
+            "fecha": "2026-04-12T07:50:56.188Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola 5 peso"
+        },
+        "-Oq4C3wZ37552TtIKFL5": {
+            "fecha": "2026-04-13T04:58:11.469Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "g"
+        },
+        "-Oq73xX-Pvlpd2kaq4ii": {
+            "fecha": "2026-04-13T18:20:57.007Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "holi"
+        }
+    },
+    "chat_-Oq7JTxHZNXGcceCUaq1_WSiANv5PBrOS312z1czvJoLbHSf1": {
+        "-Oq7KtVh9IP6yAKbu5vP": {
+            "fecha": "2026-04-13T19:35:35.198Z",
+            "nombre": "Tú",
+            "remitente": "WSiANv5PBrOS312z1czvJoLbHSf1",
+            "texto": "Ocupo polnito en mi domicilio contesta bastardo"
+        },
+        "-Oq7LGKc7biOFgK4J1yy": {
+            "fecha": "2026-04-13T19:37:12.777Z",
+            "nombre": "Tú",
+            "remitente": "DtJLv1w4WiPQ1tsm6n1xpNbZM8M2",
+            "texto": "Hola puta como estas"
+        }
+    },
+    "chat_-Oq7U6bOm-2V8wLBXHtT_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq7UMGqfR2BtvpyxwTJ": {
+            "fecha": "2026-04-13T20:16:17.710Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-Oq7UhY9nBKs0It9SEID": {
+            "fecha": "2026-04-13T20:17:48.835Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-Oq7c9v2ga8z0PXzaYaX": {
+            "fecha": "2026-04-13T20:55:25.802Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hhhhhh"
+        }
+    },
+    "chat_-Oq83-0w_zHe5uIwiSH3_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq83A53rtrcftlQXLlZ": {
+            "fecha": "2026-04-13T22:57:07.143Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "holo quiero"
+        },
+        "-Oq87AQ3iTvnyTdL1Y0n": {
+            "fecha": "2026-04-13T23:14:37.032Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqCL0VHKiENNw7MyREG": {
+            "fecha": "2026-04-14T18:54:13.886Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola"
+        },
+        "-OqDpIRTiYBpi8mkLpMH": {
+            "fecha": "2026-04-15T01:50:22.010Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hp"
+        },
+        "-OqDqEYASXLc46ZC-ALq": {
+            "fecha": "2026-04-15T01:54:28.428Z",
+            "nombre": "Yo",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        }
+    },
+    "chat_-Oq83-0w_zHe5uIwiSH3_OyGsOHY8b4T7RWXgSfkSyUFoRx93": {
+        "-OqcFnzgGjFDMx9NDGco": {
+            "fecha": "2026-04-20T00:21:12.779Z",
+            "nombre": "Yo",
+            "remitente": "OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "texto": "Hola buenas tardes"
+        },
+        "-OqcFsaI2HwJDUCTn6jz": {
+            "fecha": "2026-04-20T00:21:31.639Z",
+            "nombre": "Yo",
+            "remitente": "OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "texto": "deseo contratar el servicio"
+        }
+    },
+    "chat_-Oq8CUmcKHVaYl9BKz4O_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq8HFSj3y6vy3M7ZqlF": {
+            "fecha": "2026-04-13T23:59:19.363Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "f"
+        },
+        "-OqDyW1jLqsUzl8K1lta": {
+            "fecha": "2026-04-15T02:30:46.331Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqDyqpEqg1Ly5a6hB3L": {
+            "fecha": "2026-04-15T02:32:15.580Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "ho"
+        },
+        "-OqE0CPrFQRossoznIQj": {
+            "fecha": "2026-04-15T02:42:32.388Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqE1yD3je3bxcI-OuPz": {
+            "fecha": "2026-04-15T02:50:14.378Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqEIEZ3vAy4SqUkE1O6": {
+            "fecha": "2026-04-15T04:01:19.643Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqEIv2X9PNr8cXw7_2j": {
+            "fecha": "2026-04-15T04:04:17.785Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "hola"
+        },
+        "-OqEIxDsy9Rl2_1hWLHp": {
+            "fecha": "2026-04-15T04:04:26.704Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "que tal"
+        }
+    },
+    "chat_-OqCJlvqK6nxVB9brXHX_AHDjr9RTHxXZ1wmtZxA1zsfoToR2": {
+        "-OqEcYGg9L16AMOEG0KT": {
+            "fecha": "2026-04-15T05:34:18.574Z",
+            "nombre": "Tú",
+            "remitente": "AHDjr9RTHxXZ1wmtZxA1zsfoToR2",
+            "texto": "Hola quiero trabajar xfa."
+        },
+        "-OqEcZ9exLTh4NiJYaSK": {
+            "fecha": "2026-04-15T05:34:29.043Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "holi"
+        },
+        "-OqEcZNa4TF0Kz-wbluP": {
+            "fecha": "2026-04-15T05:34:29.936Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "no"
+        },
+        "-OqEcbqEreGhHpE7D5_q": {
+            "fecha": "2026-04-15T05:34:37.298Z",
+            "nombre": "Tú",
+            "remitente": "AHDjr9RTHxXZ1wmtZxA1zsfoToR2",
+            "texto": ":c"
+        }
+    },
+    "chat_-OqCJlvqK6nxVB9brXHX_S1FctDmtqueeGDL3hbE3fn9dYHB3": {
+        "-OqEA4cJSYjGTNRBhmoY": {
+            "fecha": "2026-04-15T03:25:42.913Z",
+            "nombre": "Tú",
+            "remitente": "S1FctDmtqueeGDL3hbE3fn9dYHB3",
+            "texto": "Hola, buenos días"
+        },
+        "-OqEAIsbQkR8i8igkLVE": {
+            "fecha": "2026-04-15T03:26:41.303Z",
+            "nombre": "Tú",
+            "remitente": "S1FctDmtqueeGDL3hbE3fn9dYHB3",
+            "texto": "Me  gustaría contratar un servicio"
+        },
+        "-OqEICM4vpl5iESviCT9": {
+            "fecha": "2026-04-15T04:01:10.620Z",
+            "nombre": "Tú",
+            "remitente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "texto": "Hola buenas tarde cuantos serian"
+        }
+    },
+    "chat_-OqEeOyLy7ycYubsoZXm_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-OqEeZAI-wl4ziwLhJS2": {
+            "fecha": "2026-04-15T05:43:13.366Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "holi!"
+        },
+        "-OqEe_J3p3f8cSw6n5_a": {
+            "fecha": "2026-04-15T05:43:18.024Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "cuanto peso cuesta"
+        },
+        "-OqEeq7wM-Wlp3RLyYsF": {
+            "fecha": "2026-04-15T05:44:20.118Z",
+            "nombre": "Tú",
+            "remitente": "46SEkF95N4UqlXo9o5x2kkHYUZs2",
+            "texto": "0 peso pero traigase tapones para la nariz"
+        },
+        "-OqEerYIdoQXyqZGP2um": {
+            "fecha": "2026-04-15T05:44:25.901Z",
+            "nombre": "Tú",
+            "remitente": "46SEkF95N4UqlXo9o5x2kkHYUZs2",
+            "texto": "Contratado"
+        }
+    },
+    "chat_-OqH4RFx_mwENUkeOqG7_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-OqHVMRKQOZXS2pOUpvh": {
+            "fecha": "2026-04-15T18:57:31.860Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        }
+    },
+    "chat_-OqH6Y5s8BEdnYFsIgNF_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-OqHtA67lRW231g7-zlK": {
+            "fecha": "2026-04-15T20:45:12.549Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-OqRtJP0N3aQFlDnDG3i": {
+            "fecha": "2026-04-17T19:22:46.952Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Prueba de QA"
+        }
+    },
+    "chat_-OqH9we5yPYTxMV5r57I_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-OqHNpEREeiIxjmIVa08": {
+            "fecha": "2026-04-15T18:23:55.211Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-OqHRGkEj0VGCdqbB3gm": {
+            "fecha": "2026-04-15T18:39:39.861Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "quiero contratarte"
+        },
+        "-OqHRLSLGkyQ3WFLshqy": {
+            "fecha": "2026-04-15T18:39:59.237Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "porfavor"
+        },
+        "-OqRouT3vlth-8Zn1OJX": {
+            "fecha": "2026-04-17T19:03:32.149Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola, este es un mensaje de prueba de caja negra"
+        },
+        "-OqS4sIiZcSZcporGbVy": {
+            "fecha": "2026-04-17T20:17:39.722Z",
+            "nombre": "Tú",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "Hola, me interesa tu servicio."
+        }
+    },
+    "chat_-OykKx18z_vV7n3QT98n_Tu4lsC8XC0fn8adwJQXWVYNINRA3": {
+        "-OykUMsHgbDYtKCIA6JW": {
+            "fecha": "2026-07-30T00:47:19.909Z",
+            "nombre": "Tú",
+            "remitente": "Tu4lsC8XC0fn8adwJQXWVYNINRA3",
+            "texto": "Hola! me encantaria contratarte!!!"
+        },
+        "-OykUVeaVY5X2Gop0IS8": {
+            "fecha": "2026-07-30T00:47:55.975Z",
+            "nombre": "Tú",
+            "remitente": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "texto": "Claro! que tipo de evento es?"
+        },
+        "-OykbfK4pvBOq7ObhowD": {
+            "fecha": "2026-07-30T01:23:36.705Z",
+            "nombre": "Tú",
+            "remitente": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "texto": "Tu comision esta lista!"
+        }
+    },
+    "chat__FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Op1bxmVsenAogEsnCaC": {
+            "fecha": "2026-03-31T06:41:03.676Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        },
+        "-Op1c9h20rH916qivMB0": {
+            "fecha": "2026-03-31T06:41:56.822Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "te la"
+        },
+        "-Op1p3Z4IQOBhlW7zmkz": {
+            "fecha": "2026-03-31T07:38:19.290Z",
+            "nombre": "Yo",
+            "remitente": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "texto": "hola"
+        }
+    },
+    "chat_-OygdRcxJzTZm27Irtsm_usr_59f79338448d458b1d06": {
+        "-Mgo05645020014f4367": {
+            "texto": "Hola",
+            "remitente": "usr_59f79338448d458b1d06",
+            "nombre": "Tú",
+            "fecha": "2026-11-09T06:35:46.560Z"
+        }
+    },
+    "chat_-Mgo0599025001b67711_usr_59f79338448d458b1d06": {
+        "-Mgo0608797001e16b68": {
+            "texto": "hola",
+            "remitente": "usr_59f79338448d458b1d06",
+            "nombre": "Tú",
+            "fecha": "2026-11-09T06:38:46.604Z"
+        },
+        "-Mgo0642099001729e67": {
+            "texto": "hola!",
+            "remitente": "usr_58e53abc952dd1936c39",
+            "nombre": "Tú",
+            "fecha": "2026-11-09T06:39:20.637Z"
+        }
+    },
+    "chat_test_item_approved_1_usr_59f79338448d458b1d06": {
+        "-Mgo0621748001431982": {
+            "texto": "hola",
+            "remitente": "usr_59f79338448d458b1d06",
+            "nombre": "Tú",
+            "fecha": "2026-11-09T19:52:48.617Z"
+        }
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "TeuIDvAjRaWHNCWfEzqVu8QssaZ2": {
+        "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "rating": 5,
+            "comentario": "Excelente servicio eléctrico, puntual y muy limpio en la instalación del centro de carga.",
+            "nombreCliente": "Carlos Hernández",
+            "pubId": "-OoTbXXlJAmkQceuaFDh",
+            "timestamp": 1776200000000
+        },
+        "CliUidDemo02XyZ9876543210AbC": {
+            "rating": 5,
+            "comentario": "El taladro inalámbrico llegó en perfecto estado con sus dos baterías cargadas. Muy recomendado.",
+            "nombreCliente": "Ana Sofía Ramírez",
+            "pubId": "-OoTaWWlIZtmQbeuaBCg",
+            "timestamp": 1776300000000
+        },
+        "0": {
+            "comentario": "¡Contraté a Carlos para cantar en el aniversario de mis padres y superó todas las expectativas! Su voz es increíble y el equipo de sonido impecable.",
+            "nombreCliente": "María Elena Torres",
+            "rating": 5,
+            "timestamp": "2026-07-26T00:27:33.878Z"
+        },
+        "1": {
+            "comentario": "El cuadro al óleo que encargué para mi sala quedó espectacular. Los detalles y colores son de calidad profesional. 100% recomendado.",
+            "nombreCliente": "Fernando Ruiz",
+            "rating": 5,
+            "timestamp": "2026-07-27T02:27:33.878Z"
+        },
+        "2": {
+            "comentario": "Me imprimió varias piezas 3D para mi proyecto universitario en menos de 24 horas y con un acabado de resina súper limpio.",
+            "nombreCliente": "Valeria Hinojosa",
+            "rating": 4.5,
+            "timestamp": "2026-07-28T00:27:33.878Z"
+        },
+        "3": {
+            "comentario": "Le alquilé la camioneta y 40 sillas para una reunión familiar. Llegó puntual, todo limpio y el chofer fue muy amable.",
+            "nombreCliente": "Roberto Garza",
+            "rating": 5,
+            "timestamp": "2026-07-29T04:27:33.878Z"
+        },
+        "Tu4lsC8XC0fn8adwJQXWVYNINRA3": {
+            "comentario": "Me encanto!",
+            "nombreCliente": "Ana Sofía Gómez",
+            "rating": 4.5,
+            "timestamp": "2026-07-30T01:16:21.182Z",
+            "uidCliente": "Tu4lsC8XC0fn8adwJQXWVYNINRA3"
+        }
+    },
+    "bKM3Y7h3iUdURpS70iMSzfI7uUO2": {
+        "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "rating": 5,
+            "comentario": "Repararon la fuga hidrosanitaria en menos de una hora y con garantía por escrito.",
+            "nombreCliente": "Carlos Hernández",
+            "pubId": "-OoTiEElQGomRjeuaSTs",
+            "timestamp": 1776350000000
+        }
+    },
+    "46SEkF95N4UqlXo9o5x2kkHYUZs2": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "comentario": "******** hola ********",
+            "nombreCliente": "Alejandro",
+            "rating": 3,
+            "timestamp": "2026-04-15T20:46:06.160Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "DtJLv1w4WiPQ1tsm6n1xpNbZM8M2": {
+        "WSiANv5PBrOS312z1czvJoLbHSf1": {
+            "comentario": "Hola bastardo ese hijo de ***** es un ****** *******, pagafantas, ******s a tu madre bastardo",
+            "nombreCliente": "gvgvghvgvg",
+            "rating": 4.5,
+            "timestamp": "2026-04-13T19:39:02.172Z",
+            "uidCliente": "WSiANv5PBrOS312z1czvJoLbHSf1"
+        }
+    },
+    "undefined": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "comentario": "muy buen trabajo!",
+            "nombreCliente": "Alejandro",
+            "rating": 4.5,
+            "timestamp": "2026-07-29T06:56:12.617Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "v2zVoh3wxwQyYb5Kbs27oVmb8L12": {
+        "AHDjr9RTHxXZ1wmtZxA1zsfoToR2": {
+            "comentario": "Me dijo que no y luego me acepto pero la paga muy buena, nada que Paquito no pueda hacer.",
+            "nombreCliente": "Paquito",
+            "rating": 4.5,
+            "timestamp": "2026-04-15T05:35:47.063Z",
+            "uidCliente": "AHDjr9RTHxXZ1wmtZxA1zsfoToR2"
+        },
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "comentario": "Hola hijo de *****",
+            "nombreCliente": "Alejandro",
+            "rating": 4.5,
+            "timestamp": "2026-04-14T01:49:48.803Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "rdIh2H9olxgw1nyzdnQaAlQoKMl1": {
+            "comentario": "****",
+            "nombreCliente": "prueba A",
+            "rating": 1.5,
+            "timestamp": "2026-04-12T05:34:53.333Z",
+            "uidCliente": "rdIh2H9olxgw1nyzdnQaAlQoKMl1"
+        }
+    }
+}

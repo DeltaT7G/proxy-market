@@ -1,0 +1,1039 @@
+{
+    "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+        "-OoTbXXlJAmkQceuaFDh": {
+            "id": "-OoTbXXlJAmkQceuaFDh",
+            "titulo": "Instalación Eléctrica Residencial Certificada",
+            "tipo": "servicio",
+            "precio": 450,
+            "tipoTrabajo": "Electricidad",
+            "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "imagen": "https:\/\/images.unsplash.com\/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+            "fecha": "2026-04-16T10:30:00.000Z"
+        },
+        "-OoTiEElQGomRjeuaSTs": {
+            "id": "-OoTiEElQGomRjeuaSTs",
+            "titulo": "Servicio de Plomería e Instalación Sanitaria",
+            "tipo": "servicio",
+            "precio": 380,
+            "tipoTrabajo": "Plomería",
+            "uidProveedor": "bKM3Y7h3iUdURpS70iMSzfI7uUO2",
+            "imagen": "https:\/\/images.unsplash.com\/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80",
+            "fecha": "2026-04-18T11:45:00.000Z"
+        }
+    },
+    "CliUidDemo02XyZ9876543210AbC": {
+        "-OoTbXXlJAmkQceuaFDh": {
+            "id": "-OoTbXXlJAmkQceuaFDh",
+            "titulo": "Instalación Eléctrica Residencial Certificada",
+            "tipo": "servicio",
+            "precio": 450,
+            "tipoTrabajo": "Electricidad",
+            "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "imagen": "https:\/\/images.unsplash.com\/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+            "fecha": "2026-04-17T14:15:00.000Z"
+        }
+    },
+    "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-OoTaWWlIZtmQbeuaBCg": {
+            "descripcion": "Se dan ejemplos del funcionamiento de la aplicacion a modo de verificar la funcionalidad de distintos modulos y su interconexion",
+            "fecha": "2026-04-11T05:46:46.802Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-OoTaWWlIZtmQbeuaBCg",
+            "precio": 4000,
+            "tipoTrabajo": "Educacion",
+            "titulo": "Ejemplo",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        },
+        "-Op0rx2JE-TJ6x3RQdgs": {
+            "descripcion": "Un servcicio",
+            "fecha": "2026-04-12T06:01:25.719Z",
+            "fechaCreacion": "2026-03-31T03:11:20.276Z",
+            "horario": "12",
+            "id": "-Op0rx2JE-TJ6x3RQdgs",
+            "precio": 200,
+            "status": "active",
+            "tipoTrabajo": "hjhjh",
+            "titulo": "Hola",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 28
+        },
+        "-Op18JtTBhbFTSyqV8V2": {
+            "descripcion": "Holaaaa",
+            "fecha": "2026-03-31T18:42:49.289Z",
+            "horario": "12",
+            "id": "-Op18JtTBhbFTSyqV8V2",
+            "precio": 122,
+            "tipoTrabajo": "hjhjh",
+            "titulo": "Nose"
+        },
+        "-Opv4MytqoASXqIKll0d": {
+            "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum",
+            "fecha": "2026-04-13T18:46:42.862Z",
+            "fechaCreacion": "2026-04-11T05:48:19.769Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-Opv4MytqoASXqIKll0d",
+            "precio": 1000,
+            "status": "active",
+            "tipoTrabajo": "ejemplo",
+            "titulo": "prueba de calificacion",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 21
+        },
+        "-Oq-6d0TfSHpyIyBbzZo": {
+            "descripcion": "QWERTY",
+            "fecha": "2026-04-12T07:18:19.954Z",
+            "fechaCreacion": "2026-04-12T05:16:19.934Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-Oq-6d0TfSHpyIyBbzZo",
+            "precio": 1234,
+            "status": "active",
+            "tipoTrabajo": "ejemplo",
+            "titulo": "prueba de calificacion 2",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 10
+        },
+        "-Oq-X0PjACxIbcaXBXhM": {
+            "descripcion": "prueba para ver que el funcionamiento sea correcto con los cambios realizados",
+            "fecha": "2026-04-13T18:20:49.918Z",
+            "fechaCreacion": "2026-04-12T07:11:35.527Z",
+            "fechaUltimaModificacion": "2026-04-12T07:13:00.637Z",
+            "horario": "1:00am-12:00pm",
+            "id": "-Oq-X0PjACxIbcaXBXhM",
+            "precio": 3000,
+            "status": "active",
+            "tipoTrabajo": "ejemplo",
+            "titulo": "Prueba de funcion revamp",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 17
+        },
+        "-OqEeOyLy7ycYubsoZXm": {
+            "descripcion": "Ayúdame a limpiar mi espacio de trabajo por favor, que ya huele feo.",
+            "fecha": "2026-04-15T05:43:07.302Z",
+            "fechaCreacion": "2026-04-15T05:42:24.755Z",
+            "horario": "16:00 - 18:00",
+            "id": "-OqEeOyLy7ycYubsoZXm",
+            "precio": 800,
+            "status": "active",
+            "tipoTrabajo": "Limpieza",
+            "titulo": "Servicio de limpieza de estudio",
+            "uidProveedor": "46SEkF95N4UqlXo9o5x2kkHYUZs2",
+            "visitas": 1
+        },
+        "-OqH6Y5s8BEdnYFsIgNF": {
+            "descripcion": "El precio va en funcion de la distancia y que se vaya a llevar, mi camioneta solo me permite llevar hasta un colchon queen size y algunos muebles",
+            "fecha": "2026-04-17T19:22:37.947Z",
+            "fechaCreacion": "2026-04-15T17:09:05.574Z",
+            "horario": "12:00 - 00:00",
+            "id": "-OqH6Y5s8BEdnYFsIgNF",
+            "precio": 3000,
+            "status": "active",
+            "tipoTrabajo": "mudanza",
+            "titulo": "Mudanza",
+            "uidProveedor": "CxOd7xbXDQQzGeiM8VYmjuc33Y33",
+            "visitas": 8
+        },
+        "-OqH9we5yPYTxMV5r57I": {
+            "descripcion": "hago webs chiquitas y pruebo que funcionen <3",
+            "fecha": "2026-07-29T06:54:10.107Z",
+            "fechaCreacion": "2026-04-15T17:23:14.475Z",
+            "horario": "00:00 - 00:00",
+            "id": "-OqH9we5yPYTxMV5r57I",
+            "precio": 100,
+            "status": "active",
+            "tipoTrabajo": "paginas",
+            "titulo": "webs chiquitas",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 16
+        }
+    },
+    "Tu4lsC8XC0fn8adwJQXWVYNINRA3": {
+        "-OykKx18z_vV7n3QT98n": {
+            "descripcion": "Servicio de canto y voz en vivo para bodas, cumpleaños y celebraciones. Repertorio variado y equipo de audio profesional listo para ambientar tu fiesta.",
+            "fecha": "2026-07-30T00:47:10.035Z",
+            "fechaCreacion": "2026-07-27T00:06:10.618Z",
+            "horario": "16:00 - 23:00",
+            "id": "-OykKx18z_vV7n3QT98n",
+            "precio": 2500,
+            "status": "active",
+            "tipoTrabajo": "Música y Canto",
+            "titulo": "Show de Música en Vivo y Canto para Fiestas y Eventos",
+            "uidProveedor": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "visitas": 314
+        }
+    },
+    "WSiANv5PBrOS312z1czvJoLbHSf1": {
+        "-Op1AX_ITtYgxllN9z25": {
+            "descripcion": "hello wwww",
+            "fecha": "2026-04-13T19:10:47.241Z",
+            "fechaCreacion": "2026-03-31T04:36:54.738Z",
+            "horario": "12:00",
+            "id": "-Op1AX_ITtYgxllN9z25",
+            "precio": 1000,
+            "status": "active",
+            "tipoTrabajo": "plomo",
+            "titulo": "plomero",
+            "uidProveedor": "5ZIrx9dSyFYdSOipVBgfBWdOldw2",
+            "visitas": 16
+        },
+        "-Opv4MytqoASXqIKll0d": {
+            "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum",
+            "fecha": "2026-04-13T19:08:27.835Z",
+            "fechaCreacion": "2026-04-11T05:48:19.769Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-Opv4MytqoASXqIKll0d",
+            "precio": 1000,
+            "status": "active",
+            "tipoTrabajo": "ejemplo",
+            "titulo": "prueba de calificacion",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "visitas": 24
+        },
+        "-Oq7JTxHZNXGcceCUaq1": {
+            "descripcion": "Hola Virgenes aqui el anticristo. Ese hijo de perra es un culero",
+            "fecha": "2026-04-13T19:35:12.576Z",
+            "fechaCreacion": "2026-04-13T19:29:24.298Z",
+            "fechaUltimaModificacion": "2026-04-13T19:32:06.840Z",
+            "horario": "11 a,m",
+            "id": "-Oq7JTxHZNXGcceCUaq1",
+            "precio": 11111111111,
+            "status": "active",
+            "tipoTrabajo": "Polnito",
+            "titulo": "Foraneos@Hub#112.22.11",
+            "uidProveedor": "DtJLv1w4WiPQ1tsm6n1xpNbZM8M2",
+            "visitas": 7
+        }
+    },
+    "rdIh2H9olxgw1nyzdnQaAlQoKMl1": {
+        "-Op0rx2JE-TJ6x3RQdgs": {
+            "descripcion": "Un servcicio",
+            "fecha": "2026-04-12T05:14:25.081Z",
+            "horario": "12",
+            "id": "-Op0rx2JE-TJ6x3RQdgs",
+            "precio": 200,
+            "tipoTrabajo": "hjhjh",
+            "titulo": "Hola",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        },
+        "-Opv4MytqoASXqIKll0d": {
+            "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum",
+            "fecha": "2026-04-12T05:15:22.478Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-Opv4MytqoASXqIKll0d",
+            "precio": 1000,
+            "tipoTrabajo": "ejemplo",
+            "titulo": "prueba de calificacion",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        },
+        "-Oq-6d0TfSHpyIyBbzZo": {
+            "descripcion": "QWERTY",
+            "fecha": "2026-04-12T05:34:00.890Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-Oq-6d0TfSHpyIyBbzZo",
+            "precio": 1234,
+            "tipoTrabajo": "ejemplo",
+            "titulo": "prueba de calificacion 2",
+            "uidProveedor": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        }
+    },
+    "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3": {
+        "-OoTaWWlIZtmQbeuaBCg": {
+            "fecha": "2026-03-31T04:19:27.781Z",
+            "horario": "12:00am-12:00pm",
+            "id": "-OoTaWWlIZtmQbeuaBCg",
+            "precio": 4000,
+            "titulo": "Ejemplo"
+        },
+        "-OobGPkqi6TB2NYsNwbP": {
+            "fecha": "2026-03-31T04:18:39.567Z",
+            "horario": "9am-5pm",
+            "id": "-OobGPkqi6TB2NYsNwbP",
+            "precio": 500,
+            "titulo": "Test Service"
+        },
+        "-Op0rx2JE-TJ6x3RQdgs": {
+            "descripcion": "Un servcicio",
+            "fecha": "2026-03-31T05:26:04.001Z",
+            "horario": "12",
+            "id": "-Op0rx2JE-TJ6x3RQdgs",
+            "precio": 200,
+            "tipoTrabajo": "hjhjh",
+            "titulo": "Hola"
+        },
+        "-Op18JtTBhbFTSyqV8V2": {
+            "descripcion": "Holaaaa",
+            "fecha": "2026-03-31T05:24:11.690Z",
+            "horario": "12",
+            "id": "-Op18JtTBhbFTSyqV8V2",
+            "precio": 122,
+            "tipoTrabajo": "hjhjh",
+            "titulo": "Nose"
+        },
+        "-Op1AX_ITtYgxllN9z25": {
+            "descripcion": "hello wwww",
+            "fecha": "2026-03-31T07:06:22.100Z",
+            "horario": "12:00",
+            "id": "-Op1AX_ITtYgxllN9z25",
+            "precio": 1000,
+            "tipoTrabajo": "plomo",
+            "titulo": "plomero"
+        }
+    },
+    "usr_59f79338448d458b1d06": {
+        "-OygdRcxJzTZm27Irtsm": {
+            "descripcion": "Comisiones abiertas, ejemplos en mi perfil",
+            "disponible": true,
+            "fechaCreacion": "2026-07-29T06:52:54.089Z",
+            "horario": "00:52 - 00:52",
+            "imagen": "service_placeholder.png",
+            "precio": 300,
+            "status": "active",
+            "stock": 1,
+            "tipo": "servicio",
+            "tipoTrabajo": "Creativo",
+            "titulo": "Comisiones y coloreado",
+            "uidProveedor": "yOzfxdZLkYUrbTPwqdqJcNOrkx23",
+            "visitas": 1,
+            "codigo_publicacion": "-OygdRcxJzTZm27Irtsm",
+            "categoria": "Creativo",
+            "estado": "active",
+            "uid_proveedor_legacy": "yOzfxdZLkYUrbTPwqdqJcNOrkx23",
+            "id_proveedor_sql": 2,
+            "id": "-OygdRcxJzTZm27Irtsm",
+            "fecha": "2026-11-09T06:35:43.895Z"
+        },
+        "-Mgo0599025001b67711": {
+            "titulo": "prueba 1",
+            "tipo": "servicio",
+            "stock": 1,
+            "disponible": true,
+            "tipoTrabajo": "prueba",
+            "horario": "10-6",
+            "precio": 1000,
+            "descripcion": "preuabs y asi",
+            "imagen": "service_placeholder.png",
+            "uidProveedor": "usr_58e53abc952dd1936c39",
+            "visitas": 1,
+            "status": "active",
+            "fechaCreacion": "2026-11-09T06:38:20.595Z",
+            "id": "-Mgo0599025001b67711",
+            "fecha": "2026-11-09T19:52:56.410Z"
+        },
+        "test_item_approved_1": {
+            "status": "active",
+            "stock": 2,
+            "visitas": 2,
+            "tipo": "servicio",
+            "disponible": true,
+            "imagen": "service_placeholder.png",
+            "codigo_publicacion": "test_item_approved_1",
+            "categoria": "Herramientas",
+            "estado": "active",
+            "uid_proveedor_legacy": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "id_proveedor_sql": 2,
+            "id": "test_item_approved_1",
+            "fecha": "2026-11-09T19:52:46.030Z"
+        }
+    },
+    "fb_demo_cliente_001": {
+        "pay_prod_2e77e8a5ca": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261130-224506-474BA7F3DBEF",
+            "fecha": "2026-11-30T22:45:06+01:00"
+        },
+        "pay_serv_16800f3976": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261130-224506-474BA7F3DBEF",
+            "fecha": "2026-11-30T22:45:06+01:00"
+        },
+        "pay_prod_f398484ed0": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030623-9D278D5BD340",
+            "fecha": "2026-12-01T03:06:23+01:00"
+        },
+        "pay_serv_d9df689381": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030623-9D278D5BD340",
+            "fecha": "2026-12-01T03:06:23+01:00"
+        },
+        "pay_prod_2490e8a24c": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030653-EBCCA833108E",
+            "fecha": "2026-12-01T03:06:53+01:00"
+        },
+        "pay_serv_944c3afcab": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030653-EBCCA833108E",
+            "fecha": "2026-12-01T03:06:53+01:00"
+        },
+        "pay_prod_4ed51705ff": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030659-87CFD06A1FCE",
+            "fecha": "2026-12-01T03:06:59+01:00"
+        },
+        "pay_serv_b6d7e1d329": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030659-87CFD06A1FCE",
+            "fecha": "2026-12-01T03:06:59+01:00"
+        },
+        "pay_prod_696609f6b8": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030705-63C5BE1D08F7",
+            "fecha": "2026-12-01T03:07:05+01:00"
+        },
+        "pay_serv_abba88c662": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030705-63C5BE1D08F7",
+            "fecha": "2026-12-01T03:07:05+01:00"
+        },
+        "probe_cat_price_a517968b": {
+            "titulo": "Catalog Price Guard Item",
+            "tipo": "producto",
+            "cantidad": 2,
+            "precio": 120,
+            "subtotal": 240,
+            "uidProveedor": "prov_test",
+            "folioTicketSql": "PRX-TKT-20261201-030710-D07AFD61EDBE",
+            "fecha": "2026-12-01T03:07:10+01:00"
+        },
+        "pay_prod_470e4579e0": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030712-CCE8D3D2D98D",
+            "fecha": "2026-12-01T03:07:12+01:00"
+        },
+        "pay_serv_2bd9e2ca79": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030712-CCE8D3D2D98D",
+            "fecha": "2026-12-01T03:07:12+01:00"
+        },
+        "pay_prod_6e71c504f7": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030717-82A1A506B29F",
+            "fecha": "2026-12-01T03:07:18+01:00"
+        },
+        "pay_serv_63591af724": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030717-82A1A506B29F",
+            "fecha": "2026-12-01T03:07:18+01:00"
+        },
+        "pay_prod_087b570179": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030723-4BAFB0BCC088",
+            "fecha": "2026-12-01T03:07:23+01:00"
+        },
+        "pay_serv_a57a61065f": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030723-4BAFB0BCC088",
+            "fecha": "2026-12-01T03:07:23+01:00"
+        },
+        "pay_prod_02c569d38f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030751-0E2F581E11C2",
+            "fecha": "2026-12-01T03:07:51+01:00"
+        },
+        "pay_serv_655b3a10c5": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030751-0E2F581E11C2",
+            "fecha": "2026-12-01T03:07:51+01:00"
+        },
+        "pay_prod_4930b290a6": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030756-C1C3DD9E565A",
+            "fecha": "2026-12-01T03:07:56+01:00"
+        },
+        "pay_serv_9967c4e13e": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030756-C1C3DD9E565A",
+            "fecha": "2026-12-01T03:07:56+01:00"
+        },
+        "pay_prod_7e02238d85": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030802-C30055F96116",
+            "fecha": "2026-12-01T03:08:03+01:00"
+        },
+        "pay_serv_1db32f3f72": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-030802-C30055F96116",
+            "fecha": "2026-12-01T03:08:03+01:00"
+        },
+        "pay_prod_195d388aac": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031352-53D49DE756B8",
+            "fecha": "2026-12-01T03:13:52+01:00"
+        },
+        "pay_serv_ea999c7642": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031352-53D49DE756B8",
+            "fecha": "2026-12-01T03:13:52+01:00"
+        },
+        "pay_prod_9adbc3a29f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031633-D2F7B4FB80E5",
+            "fecha": "2026-12-01T03:16:33+01:00"
+        },
+        "pay_serv_6aedc14bf0": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031633-D2F7B4FB80E5",
+            "fecha": "2026-12-01T03:16:33+01:00"
+        },
+        "pay_prod_8bcb1b191f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031639-404A249F32FA",
+            "fecha": "2026-12-01T03:16:39+01:00"
+        },
+        "pay_serv_bc8fa4ad92": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031639-404A249F32FA",
+            "fecha": "2026-12-01T03:16:39+01:00"
+        },
+        "pay_prod_5b05283cdb": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031645-4BF97EAF719A",
+            "fecha": "2026-12-01T03:16:45+01:00"
+        },
+        "pay_serv_6faf360c11": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031645-4BF97EAF719A",
+            "fecha": "2026-12-01T03:16:45+01:00"
+        },
+        "probe_cat_price_f6f41003": {
+            "titulo": "Catalog Price Guard Item",
+            "tipo": "producto",
+            "cantidad": 2,
+            "precio": 120,
+            "subtotal": 240,
+            "uidProveedor": "prov_test",
+            "folioTicketSql": "PRX-TKT-20261201-031650-E855E2BD7F3D",
+            "fecha": "2026-12-01T03:16:51+01:00"
+        },
+        "pay_prod_0680c53070": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031652-94B6384FBA3F",
+            "fecha": "2026-12-01T03:16:52+01:00"
+        },
+        "pay_serv_08ceff48b6": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031652-94B6384FBA3F",
+            "fecha": "2026-12-01T03:16:52+01:00"
+        },
+        "pay_prod_926cecd604": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031658-EC18BCD80DE3",
+            "fecha": "2026-12-01T03:16:58+01:00"
+        },
+        "pay_serv_43d3029af0": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031658-EC18BCD80DE3",
+            "fecha": "2026-12-01T03:16:58+01:00"
+        },
+        "pay_prod_f8833fe60d": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031704-CECEF91B93CC",
+            "fecha": "2026-12-01T03:17:04+01:00"
+        },
+        "pay_serv_db8d499cb8": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-031704-CECEF91B93CC",
+            "fecha": "2026-12-01T03:17:04+01:00"
+        },
+        "pay_prod_25194092c6": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033236-78D8484CE2BC",
+            "fecha": "2026-12-01T03:32:36+01:00"
+        },
+        "pay_serv_67cb82132e": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033236-78D8484CE2BC",
+            "fecha": "2026-12-01T03:32:36+01:00"
+        },
+        "pay_prod_d074e64e0f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033438-AD07BB201BA2",
+            "fecha": "2026-12-01T03:34:38+01:00"
+        },
+        "pay_serv_e34d06d2e3": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033438-AD07BB201BA2",
+            "fecha": "2026-12-01T03:34:38+01:00"
+        },
+        "probe_cat_price_de348bb0": {
+            "titulo": "Catalog Price Guard Item",
+            "tipo": "producto",
+            "cantidad": 2,
+            "precio": 120,
+            "subtotal": 240,
+            "uidProveedor": "prov_test",
+            "folioTicketSql": "PRX-TKT-20261201-033456-E6955CC0CFA1",
+            "fecha": "2026-12-01T03:34:56+01:00"
+        },
+        "pay_prod_e4ad1ac635": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033458-1156D3DD53F5",
+            "fecha": "2026-12-01T03:34:58+01:00"
+        },
+        "pay_serv_85bbba3ca2": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033458-1156D3DD53F5",
+            "fecha": "2026-12-01T03:34:58+01:00"
+        },
+        "pay_prod_b73979cf09": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033503-08D1C893AE56",
+            "fecha": "2026-12-01T03:35:03+01:00"
+        },
+        "pay_serv_6c4ee94ee3": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033503-08D1C893AE56",
+            "fecha": "2026-12-01T03:35:03+01:00"
+        },
+        "pay_prod_c85e34e43c": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033509-A887B9A2B839",
+            "fecha": "2026-12-01T03:35:09+01:00"
+        },
+        "pay_serv_5ba951092b": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033509-A887B9A2B839",
+            "fecha": "2026-12-01T03:35:09+01:00"
+        },
+        "pay_prod_bf9c369d0f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033530-F1DAC909ED85",
+            "fecha": "2026-12-01T03:35:31+01:00"
+        },
+        "pay_serv_6c9b95c890": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033530-F1DAC909ED85",
+            "fecha": "2026-12-01T03:35:31+01:00"
+        },
+        "pay_prod_d8c1fb6f2d": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033536-BC13EE06515C",
+            "fecha": "2026-12-01T03:35:36+01:00"
+        },
+        "pay_serv_e6ac499b17": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033536-BC13EE06515C",
+            "fecha": "2026-12-01T03:35:36+01:00"
+        },
+        "pay_prod_fa2150535f": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033542-5E18F16590F9",
+            "fecha": "2026-12-01T03:35:42+01:00"
+        },
+        "pay_serv_7565ba0750": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-033542-5E18F16590F9",
+            "fecha": "2026-12-01T03:35:42+01:00"
+        },
+        "pay_prod_dc1c2c9984": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034022-E59AAABFBAD6",
+            "fecha": "2026-12-01T03:40:22+01:00"
+        },
+        "pay_serv_58a946cc53": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034022-E59AAABFBAD6",
+            "fecha": "2026-12-01T03:40:22+01:00"
+        },
+        "pay_prod_17a0c44684": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034235-F5E29C27352C",
+            "fecha": "2026-12-01T03:42:35+01:00"
+        },
+        "pay_serv_1793747714": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034235-F5E29C27352C",
+            "fecha": "2026-12-01T03:42:35+01:00"
+        },
+        "pay_prod_acb23f5525": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034240-147650DF0867",
+            "fecha": "2026-12-01T03:42:40+01:00"
+        },
+        "pay_serv_eafb0cc93d": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034240-147650DF0867",
+            "fecha": "2026-12-01T03:42:40+01:00"
+        },
+        "pay_prod_c46d276531": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034246-23BED8142888",
+            "fecha": "2026-12-01T03:42:46+01:00"
+        },
+        "pay_serv_212edc9278": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034246-23BED8142888",
+            "fecha": "2026-12-01T03:42:46+01:00"
+        },
+        "probe_cat_price_a50a525a": {
+            "titulo": "Catalog Price Guard Item",
+            "tipo": "producto",
+            "cantidad": 2,
+            "precio": 120,
+            "subtotal": 240,
+            "uidProveedor": "prov_test",
+            "folioTicketSql": "PRX-TKT-20261201-034252-6110AD190BCB",
+            "fecha": "2026-12-01T03:42:52+01:00"
+        },
+        "pay_prod_4fcd68e1d4": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034253-D5F37B0554A5",
+            "fecha": "2026-12-01T03:42:53+01:00"
+        },
+        "pay_serv_1b510312b6": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034253-D5F37B0554A5",
+            "fecha": "2026-12-01T03:42:53+01:00"
+        },
+        "pay_prod_88c2558398": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034258-AC0CA6052A68",
+            "fecha": "2026-12-01T03:42:58+01:00"
+        },
+        "pay_serv_7df92e33a2": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034258-AC0CA6052A68",
+            "fecha": "2026-12-01T03:42:58+01:00"
+        },
+        "pay_prod_75c70d05f9": {
+            "titulo": "Taladro Percutor 20V E2E Test",
+            "tipo": "producto",
+            "cantidad": 3,
+            "precio": 250,
+            "subtotal": 750,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034304-43DD85074434",
+            "fecha": "2026-12-01T03:43:04+01:00"
+        },
+        "pay_serv_715d7b1787": {
+            "titulo": "Instalación y Calibración E2E Test",
+            "tipo": "servicio",
+            "cantidad": 1,
+            "precio": 300,
+            "subtotal": 300,
+            "uidProveedor": "",
+            "folioTicketSql": "PRX-TKT-20261201-034304-43DD85074434",
+            "fecha": "2026-12-01T03:43:04+01:00"
+        }
+    }
+}

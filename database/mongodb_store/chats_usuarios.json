@@ -1,0 +1,184 @@
+{
+    "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+        "chat_-OoTbXXlJAmkQceuaFDh_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "chatId": "chat_-OoTbXXlJAmkQceuaFDh_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "pubId": "-OoTbXXlJAmkQceuaFDh",
+            "pubTitulo": "Instalación Eléctrica Residencial Certificada",
+            "targetUid": "TeuIDvAjRaWHNCWfEzqVu8QssaZ2",
+            "ultimoMensaje": "¡Con gusto Carlos! Ya acepté tu solicitud. Puedo acudir mañana a las 10:00 AM.",
+            "fechaActualizacion": "2026-04-16T10:35:00.000Z"
+        },
+        "chat_-OoTiEElQGomRjeuaSTs_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "chatId": "chat_-OoTiEElQGomRjeuaSTs_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "pubId": "-OoTiEElQGomRjeuaSTs",
+            "pubTitulo": "Servicio de Plomería e Instalación Sanitaria",
+            "targetUid": "bKM3Y7h3iUdURpS70iMSzfI7uUO2",
+            "ultimoMensaje": "Hola Carlos, sí claro, pasamos a tu domicilio a las 16:00 hrs.",
+            "fechaActualizacion": "2026-04-18T11:50:00.000Z"
+        }
+    },
+    "TeuIDvAjRaWHNCWfEzqVu8QssaZ2": {
+        "chat_-OoTbXXlJAmkQceuaFDh_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "chatId": "chat_-OoTbXXlJAmkQceuaFDh_FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "pubId": "-OoTbXXlJAmkQceuaFDh",
+            "pubTitulo": "Instalación Eléctrica Residencial Certificada",
+            "targetUid": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "ultimoMensaje": "¡Con gusto Carlos! Ya acepté tu solicitud. Puedo acudir mañana a las 10:00 AM.",
+            "fechaActualizacion": "2026-04-16T10:35:00.000Z"
+        }
+    },
+    "5ZIrx9dSyFYdSOipVBgfBWdOldw2": {
+        "chat_-Op1AX_ITtYgxllN9z25_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Op1AX_ITtYgxllN9z25_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "plomero",
+            "timestamp": 1774944067462,
+            "ultimoMensaje": "hola"
+        }
+    },
+    "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "chat_-OoTaWWlIZtmQbeuaBCg_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OoTaWWlIZtmQbeuaBCg_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "otroUsuarioNombre": "Proveedor Desconocido",
+            "pubTitulo": "Ejemplo jaja",
+            "timestamp": 1776107912984,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-Op18JtTBhbFTSyqV8V2_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Op18JtTBhbFTSyqV8V2_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "otroUsuarioNombre": "Proveedor Desconocido",
+            "pubTitulo": "Nose",
+            "timestamp": 1774944195436,
+            "ultimoMensaje": "Buenp"
+        },
+        "chat_-Op1AX_ITtYgxllN9z25_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Op1AX_ITtYgxllN9z25_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "5ZIrx9dSyFYdSOipVBgfBWdOldw2",
+            "otroUsuarioNombre": "Proveedor Desconocido",
+            "pubTitulo": "plomero",
+            "timestamp": 1774944067447,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-Oq83-0w_zHe5uIwiSH3_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Oq83-0w_zHe5uIwiSH3_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "",
+            "timestamp": 1776218068842,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-OqH4RFx_mwENUkeOqG7_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OqH4RFx_mwENUkeOqG7_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "xRw0wYiBRNN72p0XA0bPEqJhaUi2",
+            "otroUsuarioNombre": "Meseros",
+            "pubTitulo": "Meseros",
+            "timestamp": 1776279451959,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-OqH9we5yPYTxMV5r57I_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OqH9we5yPYTxMV5r57I_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "otroUsuarioNombre": "Ejemplos",
+            "pubTitulo": "webs chiquitas",
+            "timestamp": 1776278399835,
+            "ultimoMensaje": "porfavor"
+        },
+        "chat__FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat__FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "",
+            "otroUsuarioNombre": "Proveedor Desconocido",
+            "pubTitulo": "Hola",
+            "timestamp": 1774942700255,
+            "ultimoMensaje": "hola"
+        }
+    },
+    "OyGsOHY8b4T7RWXgSfkSyUFoRx93": {
+        "chat_-Oq83-0w_zHe5uIwiSH3_OyGsOHY8b4T7RWXgSfkSyUFoRx93": {
+            "chatId": "chat_-Oq83-0w_zHe5uIwiSH3_OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "otroUsuarioNombre": "Proveedor",
+            "pubTitulo": "ejemplo 2",
+            "timestamp": 1776644491847,
+            "ultimoMensaje": "deseo contratar el servicio"
+        }
+    },
+    "chat__FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "chatId": "chat__FucHYL4cZRZwYMAgJy9sGirxqKL2",
+        "mensajesSinLeer": 0,
+        "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+        "otroUsuarioNombre": "Usuario",
+        "pubTitulo": "Hola",
+        "timestamp": 1774942700270,
+        "ultimoMensaje": "hola"
+    },
+    "v2zVoh3wxwQyYb5Kbs27oVmb8L12": {
+        "chat_-OoTaWWlIZtmQbeuaBCg_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OoTaWWlIZtmQbeuaBCg_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "Ejemplo jaja",
+            "timestamp": 1776107913013,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-Op18JtTBhbFTSyqV8V2_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Op18JtTBhbFTSyqV8V2_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "Nose",
+            "timestamp": 1774944195439,
+            "ultimoMensaje": "Buenp"
+        },
+        "chat_-Oq83-0w_zHe5uIwiSH3_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-Oq83-0w_zHe5uIwiSH3_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "",
+            "timestamp": 1776218068840,
+            "ultimoMensaje": "hola"
+        },
+        "chat_-Oq83-0w_zHe5uIwiSH3_OyGsOHY8b4T7RWXgSfkSyUFoRx93": {
+            "chatId": "chat_-Oq83-0w_zHe5uIwiSH3_OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "ejemplo 2",
+            "timestamp": 1776644491849,
+            "ultimoMensaje": "deseo contratar el servicio"
+        },
+        "chat_-OqH9we5yPYTxMV5r57I_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OqH9we5yPYTxMV5r57I_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "webs chiquitas",
+            "timestamp": 1776278399850,
+            "ultimoMensaje": "porfavor"
+        }
+    },
+    "xRw0wYiBRNN72p0XA0bPEqJhaUi2": {
+        "chat_-OqH4RFx_mwENUkeOqG7_FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatId": "chat_-OqH4RFx_mwENUkeOqG7_FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensajesSinLeer": 0,
+            "otroUsuarioId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "otroUsuarioNombre": "Usuario",
+            "pubTitulo": "Meseros",
+            "timestamp": 1776279451961,
+            "ultimoMensaje": "hola"
+        }
+    }
+}

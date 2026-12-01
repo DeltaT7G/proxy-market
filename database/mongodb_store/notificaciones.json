@@ -1,0 +1,644 @@
+{
+    "TeuIDvAjRaWHNCWfEzqVu8QssaZ2": {
+        "notif_001": {
+            "tipo": "solicitud",
+            "mensaje": "¡Carlos Hernández solicitó tu servicio de Instalación Eléctrica Residencial Certificada!",
+            "link": "Historial.php",
+            "leido": false,
+            "fecha": "2026-04-16T10:30:05.000Z",
+            "timestamp": 1776335405000
+        },
+        "notif_002": {
+            "tipo": "calificacion",
+            "mensaje": "Carlos Hernández te calificó con 5 estrellas.",
+            "link": "perfil_proveedor.php",
+            "leido": false,
+            "fecha": "2026-04-16T18:00:00.000Z",
+            "timestamp": 1776362400000
+        },
+        "-OykUKVrrYdcKHKravk9": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Ana Sofía Gómez solicitó tu servicio!",
+            "timestamp": "2026-07-30T00:47:10.217Z",
+            "tipo": "solicitud"
+        },
+        "-OykUMsJBu6G2273B6Qs": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=Tu4lsC8XC0fn8adwJQXWVYNINRA3",
+            "mensaje": "Nuevo mensaje: Hola! me encantaria contr...",
+            "timestamp": "2026-07-30T00:47:19.911Z",
+            "tipo": "mensaje"
+        },
+        "-Oyka05mCc9LyYb563B_": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Ana Sofía Gómez ha calificado tu servicio \"Show de Música en Vivo y Canto para Fiestas y Eventos\" con 4.5 estrellas.",
+            "timestamp": "2026-07-30T01:16:21.617Z",
+            "tipo": "calificacion"
+        }
+    },
+    "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+        "notif_003": {
+            "tipo": "sistema",
+            "mensaje": "¡Tu solicitud para Instalación Eléctrica Residencial Certificada fue aceptada!",
+            "link": "Historial.php",
+            "leido": false,
+            "fecha": "2026-04-16T10:34:00.000Z",
+            "timestamp": 1776335640000
+        }
+    },
+    "46SEkF95N4UqlXo9o5x2kkHYUZs2": {
+        "-OqHO0UMWp5pdUKrddcx": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Alejandro ha calificado tu servicio \"Servicio de limpieza de estudio\" con 3 estrellas.",
+            "timestamp": "2026-04-15T18:24:44.676Z",
+            "tipo": "calificacion"
+        },
+        "-OqHO4ACSsm9Mb0HqAFh": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Alejandro ha calificado tu servicio \"Servicio de limpieza de estudio\" con 3 estrellas.",
+            "timestamp": "2026-04-15T18:24:59.777Z",
+            "tipo": "calificacion"
+        },
+        "-OqHXgnIWMHsVb0x5Hch": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Alejandro ha calificado tu servicio \"Servicio de limpieza de estudio\" con 3 estrellas.",
+            "timestamp": "2026-04-15T19:07:01.359Z",
+            "tipo": "calificacion"
+        },
+        "-OqHtNFlMMUbarp-0-8q": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Alejandro ha calificado tu servicio \"Servicio de limpieza de estudio\" con 3 estrellas.",
+            "timestamp": "2026-04-15T20:46:06.405Z",
+            "tipo": "calificacion"
+        }
+    },
+    "5ZIrx9dSyFYdSOipVBgfBWdOldw2": {
+        "-Oq7FDIOFTUNW9DW3c_t": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡gvgvghvgvg solicitó tu servicio!",
+            "timestamp": "2026-04-13T19:10:47.501Z",
+            "tipo": "solicitud"
+        },
+        "-Oq7FFCDGPJapI1oKIyt": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje: Vete alv...",
+            "timestamp": "2026-04-13T19:10:55.298Z",
+            "tipo": "mensaje"
+        }
+    },
+    "CxOd7xbXDQQzGeiM8VYmjuc33Y33": {
+        "-OqHToVt6Lu1wU--uSwg": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-15T18:50:04.312Z",
+            "tipo": "solicitud"
+        },
+        "-OqHt9QoG16Lwq9_VuTl": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-15T20:45:09.778Z",
+            "tipo": "solicitud"
+        },
+        "-OqHtA69Hq43HwaetFC_": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensaje": "Nuevo mensaje: hola...",
+            "timestamp": "2026-04-15T20:45:12.552Z",
+            "tipo": "mensaje"
+        },
+        "-OqRtHJ0KmyKoEtPf12i": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-17T19:22:38.377Z",
+            "tipo": "solicitud"
+        },
+        "-OqRtJP2rFRBuSFDXtUL": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensaje": "Nuevo mensaje: Prueba de QA...",
+            "timestamp": "2026-04-17T19:22:46.955Z",
+            "tipo": "mensaje"
+        }
+    },
+    "DtJLv1w4WiPQ1tsm6n1xpNbZM8M2": {
+        "-Oq7Ko2bj03bZr8sSTYs": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡gvgvghvgvg solicitó tu servicio!",
+            "timestamp": "2026-04-13T19:35:12.857Z",
+            "tipo": "solicitud"
+        },
+        "-Oq7KtVjkFymVE-WiNWK": {
+            "leido": true,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje: Ocupo polnito en mi domic...",
+            "timestamp": "2026-04-13T19:35:35.201Z",
+            "tipo": "mensaje"
+        },
+        "-Oq7Lg9ZuNqmswMLhe3y": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "gvgvghvgvg ha calificado tu servicio \"Foraneos@Hub#112.22.11\" con 4.5 estrellas.",
+            "timestamp": "2026-04-13T19:39:02.592Z",
+            "tipo": "calificacion"
+        }
+    },
+    "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+        "-Oq8exujUAeZfzmI7mdX": {
+            "leido": true,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"****\" ha sido aceptada!",
+            "timestamp": "2026-04-14T01:47:16.421Z",
+            "tipo": "aceptacion"
+        },
+        "-Oq8fPmn6UbazcjOF_C8": {
+            "leido": true,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"****\" ha sido aceptada!",
+            "timestamp": "2026-04-14T01:49:14.643Z",
+            "tipo": "aceptacion"
+        },
+        "-OqCq3r9-MFe7BjkUJX0": {
+            "leido": true,
+            "link": "perfil_cliente",
+            "mensaje": "Tu solicitud para 'ejemplo 2' ha sido rechazada.",
+            "timestamp": "2026-04-14T15:14:16",
+            "tipo": "rechazo"
+        },
+        "-OqDqEdWheSE6mVmw83P": {
+            "extraId": "v2zVoh3wxwQyYb5Kbs27oVmb8L12",
+            "id": "-OqDqEdWheSE6mVmw83P",
+            "leido": true,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: hola...",
+            "timestamp": "2026-04-15T01:54:28",
+            "tipo": "mensaje"
+        },
+        "-OqDyW1mB8LtD-n8Y5vQ": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: hola...",
+            "timestamp": "2026-04-15T02:30:46.335Z",
+            "tipo": "mensaje"
+        },
+        "-OqDyqpG5XBbdZqIoalB": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: ho...",
+            "timestamp": "2026-04-15T02:32:15.582Z",
+            "tipo": "mensaje"
+        },
+        "-OqE0CPtju39xvoHyLvH": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: hola...",
+            "timestamp": "2026-04-15T02:42:32.390Z",
+            "tipo": "mensaje"
+        },
+        "-OqE1yD6Ffv-ps2BL_ZS": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: hola...",
+            "timestamp": "2026-04-15T02:50:14.382Z",
+            "tipo": "mensaje"
+        },
+        "-OqEIEZ48z81uwj63pn0": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: hola...",
+            "timestamp": "2026-04-15T04:01:19.645Z",
+            "tipo": "mensaje"
+        },
+        "-OqEIv2YngzC3K4CTQCK": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: hola...",
+            "timestamp": "2026-04-15T04:04:17.787Z",
+            "tipo": "mensaje"
+        },
+        "-OqEIxDt7PgaLj-Qzgfy": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: que tal...",
+            "timestamp": "2026-04-15T04:04:26.705Z",
+            "tipo": "mensaje"
+        },
+        "-OqEeq7xKqHZ8Y2KsU1C": {
+            "leido": false,
+            "link": "vistapublicacion.php?id=-OqEeOyLy7ycYubsoZXm",
+            "mensaje": "Mensaje del proveedor: 0 peso pero traigase tapo...",
+            "timestamp": "2026-04-15T05:44:20.120Z",
+            "tipo": "mensaje"
+        },
+        "-OqEerYIdoQXyqZGP2un": {
+            "leido": true,
+            "link": "vistapublicacion.php?id=-OqEeOyLy7ycYubsoZXm",
+            "mensaje": "Mensaje del proveedor: Contratado...",
+            "timestamp": "2026-04-15T05:44:25.902Z",
+            "tipo": "mensaje"
+        },
+        "-OqEesi_ESHQGQKdiag5": {
+            "leido": false,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"Servicio de limpieza de estudio\" ha sido aceptada!",
+            "timestamp": "2026-04-15T05:44:30.720Z",
+            "tipo": "aceptacion"
+        },
+        "-OqHUZXkURaNCuPaO0Xg": {
+            "leido": false,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"webs chiquitas\" ha sido aceptada!",
+            "timestamp": "2026-04-15T18:53:21.035Z",
+            "tipo": "aceptacion"
+        },
+        "-OqHtkMgW1Asu5WP-Id-": {
+            "leido": false,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"webs chiquitas\" ha sido aceptada!",
+            "timestamp": "2026-04-15T20:47:45.181Z",
+            "tipo": "aceptacion"
+        }
+    },
+    "S1FctDmtqueeGDL3hbE3fn9dYHB3": {
+        "-OqEICM8jmrtzUMaz_mE": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: Hola buenas tarde cuantos...",
+            "timestamp": "2026-04-15T04:01:10.625Z",
+            "tipo": "mensaje"
+        }
+    },
+    "Tu4lsC8XC0fn8adwJQXWVYNINRA3": {
+        "-OykUVeb5wX1KOdRj_d3": {
+            "leido": false,
+            "link": "vistapublicacion.php?id=-OykKx18z_vV7n3QT98n",
+            "mensaje": "Mensaje del proveedor: Claro! que tipo de evento...",
+            "timestamp": "2026-07-30T00:47:55.976Z",
+            "tipo": "mensaje"
+        },
+        "-OykbfK6DlXsk7H2QMUa": {
+            "leido": false,
+            "link": "vistapublicacion.php?id=-OykKx18z_vV7n3QT98n",
+            "mensaje": "Mensaje del proveedor: Tu comision esta lista!...",
+            "timestamp": "2026-07-30T01:23:36.708Z",
+            "tipo": "mensaje"
+        }
+    },
+    "WSiANv5PBrOS312z1czvJoLbHSf1": {
+        "-Oq7ExW9ve3o2nQSJctw": {
+            "leido": true,
+            "link": "mensajes.php",
+            "mensaje": "Mensaje del proveedor: Hola rulo...",
+            "timestamp": "2026-04-13T19:09:38.852Z",
+            "tipo": "mensaje"
+        },
+        "-Oq7LGKeEFSG2YpWhUjQ": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje de Alguien: \"Hola puta como estas\"",
+            "timestamp": "2026-04-13T19:37:12.780Z",
+            "tipo": "mensaje"
+        },
+        "-Oq7LJPY65_K0v6veXVO": {
+            "leido": true,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"Foraneos@Hub#112.22.11\" ha sido aceptada!",
+            "timestamp": "2026-04-13T19:37:25.385Z",
+            "tipo": "aceptacion"
+        },
+        "-Oq8AffOZtSQR2Ghfn1w": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Alguien ha marcado la conversación como COMPLETADA.",
+            "timestamp": "2026-04-13T23:29:55.612Z",
+            "tipo": "mensaje"
+        }
+    },
+    "rdIh2H9olxgw1nyzdnQaAlQoKMl1": {
+        "-Oq-AlBPGoEpBHLBjJ3c": {
+            "leido": true,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"prueba de calificacion 2\" ha sido aceptada! Ya puedes calificar el servicio desde tu historial.",
+            "timestamp": "2026-04-12T05:34:21.973Z",
+            "tipo": "aceptacion"
+        }
+    },
+    "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3": {
+        "-Oq-_tIOg6n15WuvS_Zv": {
+            "leido": false,
+            "link": "perfil_cliente.php",
+            "mensaje": "¡Tu solicitud para \"Ejemplo\" ha sido aceptada!",
+            "timestamp": "2026-04-12T07:28:30.854Z",
+            "tipo": "aceptacion"
+        },
+        "-Oq-f6QstGmjokrznmcs": {
+            "leido": false,
+            "link": "perfil_cliente.php",
+            "mensaje": "Tu solicitud para \"Ejemplo jaja\" no ha sido aceptada en este momento.",
+            "timestamp": "2026-04-12T07:51:19.444Z",
+            "tipo": "rechazo"
+        }
+    },
+    "v2zVoh3wxwQyYb5Kbs27oVmb8L12": {
+        "-Oq8HEkHjCWzpCt9jd9y": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-13T23:59:16.455Z",
+            "tipo": "solicitud"
+        },
+        "-Oq8HFSqxYXPNnOKJ2jh": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje: f...",
+            "timestamp": "2026-04-13T23:59:19.371Z",
+            "tipo": "mensaje"
+        },
+        "-Oq8f92knhPyL5ZzZgiZ": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-14T01:48:06.093Z",
+            "tipo": "solicitud"
+        },
+        "-Oq8fYBlepQ2zBNfmMus": {
+            "leido": false,
+            "link": "perfil_proveedor.php",
+            "mensaje": "Alejandro ha calificado tu servicio \"****\" con 4.5 estrellas.",
+            "timestamp": "2026-04-14T01:49:49.068Z",
+            "tipo": "calificacion"
+        },
+        "-OqCL0YBO2JZRp_ekelU": {
+            "leido": true,
+            "link": "Bandeja",
+            "mensaje": "Nuevo mensaje: Hola...",
+            "timestamp": "2026-04-14T12:54:14",
+            "tipo": "mensaje"
+        },
+        "-OqDpIjsVrzLhZcqtH2U": {
+            "extraId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "id": "-OqDpIjsVrzLhZcqtH2U",
+            "leido": true,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: hp...",
+            "timestamp": "2026-04-15T01:50:23",
+            "tipo": "mensaje"
+        },
+        "-OqEA-QWsEMbQNBFXgZb": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡MARIANA solicitó tu servicio!",
+            "timestamp": "2026-04-15T03:25:21.616Z",
+            "tipo": "solicitud"
+        },
+        "-OqEA4ceUTiPlLMwabJi": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje: Hola, buenos días...",
+            "timestamp": "2026-04-15T03:25:42.938Z",
+            "tipo": "mensaje"
+        },
+        "-OqEAIsdHlBRWzCKqwck": {
+            "leido": false,
+            "link": "mensajes.php",
+            "mensaje": "Nuevo mensaje: Me  gustaría contratar un...",
+            "timestamp": "2026-04-15T03:26:41.305Z",
+            "tipo": "mensaje"
+        },
+        "-OqEcT3mpzVUX2naodrD": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Paquito solicitó tu servicio!",
+            "timestamp": "2026-04-15T05:33:57.269Z",
+            "tipo": "solicitud"
+        },
+        "-OqEcYGn5NLWCsx_vZ5U": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=AHDjr9RTHxXZ1wmtZxA1zsfoToR2",
+            "mensaje": "Nuevo mensaje: Hola quiero trabajar xfa....",
+            "timestamp": "2026-04-15T05:34:18.582Z",
+            "tipo": "mensaje"
+        },
+        "-OqEcbqF0OzGbcFPJvg2": {
+            "leido": true,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=AHDjr9RTHxXZ1wmtZxA1zsfoToR2",
+            "mensaje": "Nuevo mensaje: :c...",
+            "timestamp": "2026-04-15T05:34:37.299Z",
+            "tipo": "mensaje"
+        },
+        "-OqHNoXaPCu4YIlrzN9o": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-15T18:23:52.342Z",
+            "tipo": "solicitud"
+        },
+        "-OqHNpET8vhYaSZN9pGc": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensaje": "Nuevo mensaje: hola...",
+            "timestamp": "2026-04-15T18:23:55.214Z",
+            "tipo": "mensaje"
+        },
+        "-OqHRGooE2ds8SJ_BCBJ": {
+            "extraId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "id": "-OqHRGooE2ds8SJ_BCBJ",
+            "leido": false,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: quiero contratarte...",
+            "timestamp": "2026-04-15T12:39:40",
+            "tipo": "mensaje"
+        },
+        "-OqHRLafBXOilNHJnGL0": {
+            "extraId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "id": "-OqHRLafBXOilNHJnGL0",
+            "leido": true,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: porfavor...",
+            "timestamp": "2026-04-15T12:39:59",
+            "tipo": "mensaje"
+        },
+        "-OqHXPkxnJvR_Spkb8L6": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-15T19:05:47.476Z",
+            "tipo": "solicitud"
+        },
+        "-OqRoo20cbrVd_Jb_dnB": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-17T19:03:05.846Z",
+            "tipo": "solicitud"
+        },
+        "-OqRouT72DJXKw-XoHuR": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensaje": "Nuevo mensaje: Hola, este es un mensaje ...",
+            "timestamp": "2026-04-17T19:03:32.157Z",
+            "tipo": "mensaje"
+        },
+        "-OqS4oBl98yQBXGbaBTe": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-17T20:17:22.894Z",
+            "tipo": "solicitud"
+        },
+        "-OqS4sIlK7s-3pi50PLQ": {
+            "leido": false,
+            "link": "muro_publicaciones.php?pubId=undefined&clientId=FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "mensaje": "Nuevo mensaje: Hola, me interesa tu serv...",
+            "timestamp": "2026-04-17T20:17:39.726Z",
+            "tipo": "mensaje"
+        },
+        "-OqS75srWOc23dMMvRRK": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-17T20:27:23.726Z",
+            "tipo": "solicitud"
+        },
+        "-OqS77XHzTaKidXE9jPT": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-04-17T20:27:30.472Z",
+            "tipo": "solicitud"
+        },
+        "-OqcFo27DJrHRuvFbX7N": {
+            "extraId": "OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "id": "-OqcFo27DJrHRuvFbX7N",
+            "leido": false,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: Hola buenas tardes...",
+            "timestamp": "2026-04-19T18:21:13",
+            "tipo": "mensaje"
+        },
+        "-OqcFsdWn1Wf6QDEWvWF": {
+            "extraId": "OyGsOHY8b4T7RWXgSfkSyUFoRx93",
+            "id": "-OqcFsdWn1Wf6QDEWvWF",
+            "leido": false,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: deseo contratar el servic...",
+            "timestamp": "2026-04-19T18:21:31",
+            "tipo": "mensaje"
+        },
+        "-OygdjJNaUMSjDIvmBZQ": {
+            "leido": false,
+            "link": "Historial.php",
+            "mensaje": "¡Alejandro solicitó tu servicio!",
+            "timestamp": "2026-07-29T06:54:10.577Z",
+            "tipo": "solicitud"
+        }
+    },
+    "xRw0wYiBRNN72p0XA0bPEqJhaUi2": {
+        "-OqHVMSqPztvMJ5CqOAd": {
+            "extraId": "FucHYL4cZRZwYMAgJy9sGirxqKL2",
+            "id": "-OqHVMSqPztvMJ5CqOAd",
+            "leido": false,
+            "link": "Chat",
+            "mensaje": "Nuevo mensaje: hola...",
+            "timestamp": "2026-04-15T12:57:31",
+            "tipo": "mensaje"
+        }
+    },
+    "yOzfxdZLkYUrbTPwqdqJcNOrkx23": {
+        "-Mgo0007211001f70e4c": {
+            "tipo": "solicitud",
+            "mensaje": "¡ejemplo solicitó tu servicio!",
+            "link": "Historial.php",
+            "leido": false,
+            "timestamp": "2026-11-09T06:35:44.003Z"
+        },
+        "-Mgo057552200122859d": {
+            "tipo": "mensaje",
+            "mensaje": "Nuevo mensaje: Hola...",
+            "link": "mensajes.php",
+            "leido": false,
+            "timestamp": "2026-11-09T06:35:46.571Z"
+        }
+    },
+    "usr_58e53abc952dd1936c39": {
+        "-Mgo004539300152d72b": {
+            "tipo": "solicitud",
+            "mensaje": "¡ejemplo solicitó tu servicio!",
+            "link": "Historial.php",
+            "leido": false,
+            "timestamp": "2026-11-09T06:38:43.042Z"
+        },
+        "-Mgo06092870013d785e": {
+            "tipo": "mensaje",
+            "mensaje": "Nuevo mensaje: hola...",
+            "link": "mensajes.php",
+            "leido": true,
+            "timestamp": "2026-11-09T06:38:46.606Z"
+        },
+        "-Mgo0507992001927baa": {
+            "tipo": "solicitud",
+            "mensaje": "¡ejemplo solicitó tu servicio!",
+            "link": "Historial.php",
+            "leido": false,
+            "timestamp": "2026-11-09T19:52:56.503Z"
+        }
+    },
+    "usr_59f79338448d458b1d06": {
+        "-Mgo0642864001d73d0f": {
+            "tipo": "mensaje",
+            "mensaje": "Nuevo mensaje de prueba: \"hola!\"",
+            "link": "mensajes.php",
+            "leido": false,
+            "timestamp": "2026-11-09T06:39:20.639Z"
+        }
+    },
+    "prov_test": {
+        "-Mgo09420270015079b9": {
+            "tipo": "compra",
+            "mensaje": "Nueva venta confirmada (PRX-TKT-20261201-030710-D07AFD61EDBE): 2x Catalog Price Guard Item",
+            "link": "ticket.php?folio=PRX-TKT-20261201-030710-D07AFD61EDBE",
+            "folioTicketSql": "PRX-TKT-20261201-030710-D07AFD61EDBE",
+            "leido": false,
+            "fecha": "2026-12-01T03:07:10+01:00",
+            "timestamp": 1796090830942
+        },
+        "-Mgo0039662001f77021": {
+            "tipo": "compra",
+            "mensaje": "Nueva venta confirmada (PRX-TKT-20261201-031650-E855E2BD7F3D): 2x Catalog Price Guard Item",
+            "link": "ticket.php?folio=PRX-TKT-20261201-031650-E855E2BD7F3D",
+            "folioTicketSql": "PRX-TKT-20261201-031650-E855E2BD7F3D",
+            "leido": false,
+            "fecha": "2026-12-01T03:16:51+01:00",
+            "timestamp": 1796091411040
+        },
+        "-Mgo07794540015c72ff": {
+            "tipo": "compra",
+            "mensaje": "Nueva venta confirmada (PRX-TKT-20261201-033456-E6955CC0CFA1): 2x Catalog Price Guard Item",
+            "link": "ticket.php?folio=PRX-TKT-20261201-033456-E6955CC0CFA1",
+            "folioTicketSql": "PRX-TKT-20261201-033456-E6955CC0CFA1",
+            "leido": false,
+            "fecha": "2026-12-01T03:34:56+01:00",
+            "timestamp": 1796092496779
+        },
+        "-Mgo0166649001c5bdd9": {
+            "tipo": "compra",
+            "mensaje": "Nueva venta confirmada (PRX-TKT-20261201-034252-6110AD190BCB): 2x Catalog Price Guard Item",
+            "link": "ticket.php?folio=PRX-TKT-20261201-034252-6110AD190BCB",
+            "folioTicketSql": "PRX-TKT-20261201-034252-6110AD190BCB",
+            "leido": false,
+            "fecha": "2026-12-01T03:42:52+01:00",
+            "timestamp": 1796092972167
+        }
+    }
+}

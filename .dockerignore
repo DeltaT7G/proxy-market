@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+database/config.local.php
+.agents
+docs/*.pdf
+ProyectoF2_ProxyMarket.pdf
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.log
+.phpunit.result.cache
+node_modules
+vendor

@@ -1,0 +1,455 @@
+{
+    "-OoTbXXlJAmkQceuaFDh": {
+        "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "uidCliente": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "nombre": "Carlos Hernández",
+            "fecha": "2026-04-16T10:30:00.000Z",
+            "estado": "aceptada",
+            "timestamp": 1776335400000
+        },
+        "CliUidDemo02XyZ9876543210AbC": {
+            "uidCliente": "CliUidDemo02XyZ9876543210AbC",
+            "nombre": "Ana Sofía Ramírez",
+            "fecha": "2026-04-17T14:15:00.000Z",
+            "estado": "pendiente",
+            "timestamp": 1776435300000
+        }
+    },
+    "-OoTfBBlNDmkQgeuaMNn": {
+        "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "uidCliente": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "nombre": "Carlos Hernández",
+            "fecha": "2026-04-18T09:00:00.000Z",
+            "estado": "aceptada",
+            "timestamp": 1776502800000
+        }
+    },
+    "-OoTiEElQGomRjeuaSTs": {
+        "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6": {
+            "uidCliente": "FT3kP9mN2xWqZvL8rJ5sK1dH4gB6",
+            "nombre": "Carlos Hernández",
+            "fecha": "2026-04-18T11:45:00.000Z",
+            "estado": "aceptada",
+            "timestamp": 1776512700000
+        }
+    },
+    "-OoTaWWlIZtmQbeuaBCg": {
+        "-OoTb78OT5T_Wn7aguw3": {
+            "estado": "pendiente",
+            "fecha": "2026-03-24T06:51:08.481Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-OoaAlpgGEDPeLjBlrKe": {
+            "estado": "pendiente",
+            "fecha": "2026-03-25T18:08:33.124Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op0IcLpjpU-1vFB-AOk": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T00:32:25.791Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op16XvgR_sBylY5Ly2k": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:19:27.381Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op49EsXsTxbXO-Y5bGg": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T18:29:53.914Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "aceptada": false,
+            "chatStatus": "completed",
+            "estado": "aceptada",
+            "fecha": "2026-03-31 17:12:03",
+            "nombre": "Cliente",
+            "rechazada": false,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3": {
+            "estado": "rechazada"
+        }
+    },
+    "-OobGPkqi6TB2NYsNwbP": {
+        "-Op0qspF5PY7LpJ7ErKp": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:06:42.695Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op0r87gSLIytHoFqWMD": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:07:49.475Z",
+            "uidCliente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        },
+        "-Op0rd3XCgngo6G4uzT-": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:10:00.279Z",
+            "uidCliente": "v2zVoh3wxwQyYb5Kbs27oVmb8L12"
+        },
+        "-Op15z0JmiG4he6iCsHM": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:17:00.235Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op16M6updsbEW9Jk89e": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:18:39.339Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        }
+    },
+    "-Op0rx2JE-TJ6x3RQdgs": {
+        "-Op0s5iBDa06gInsTvD1": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:12:01.723Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op0uOKPn7iNbtk5d9Q5": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:22:02.250Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op0uhbMDyaHRgvCoz06": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:23:25.461Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op11DLqU9EBO0a_U2Fn": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:56:14.426Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op11JnUxsNng2irmthB": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:56:40.839Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op11M59K5Gmkqi-xANS": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:56:48.181Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op11UqdXrXRK1b8XaHx": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T03:57:26.207Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op17kxF_bhoWArKSW7D": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:24:49.112Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op18Cs27XcceejTrCXD": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:26:47.460Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op18E9jhmBpX8PNqF5I": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:26:52.752Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op18oVMVE9_HqRVS7mJ": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:29:25.687Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op1LmZr6tsYF_Gck5VV": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T05:26:03.466Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op49Dg-SjO2EgYcFnbv": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T18:29:48.976Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatStatus": "completed",
+            "estado": "pendiente",
+            "fecha": "2026-04-12T06:01:25.836Z",
+            "nombre": "Alejandro",
+            "timestamp": 1775973685836,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-Op18JtTBhbFTSyqV8V2": {
+        "-Op18WF7AowXMvHRTwz2": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:28:06.826Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op1AfSlAQHSLvlxQ5jP": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:37:33.387Z",
+            "uidCliente": "3ZkH4RDyldZowIiR89bUpyPQVoY2"
+        },
+        "-Op1LMFU9xmAY5J4kdLF": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T05:24:11.579Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op49CWnbArFT0xaNCUt": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T18:29:44.265Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "-Op49rqVXOUKBZqHq4dl": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T18:32:37.622Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "3ZkH4RDyldZowIiR89bUpyPQVoY2": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:47:48.984Z",
+            "uidCliente": "3ZkH4RDyldZowIiR89bUpyPQVoY2"
+        },
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatStatus": "completed",
+            "estado": "aceptada",
+            "fecha": "2026-03-31T06:44:21.558Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-Op1AX_ITtYgxllN9z25": {
+        "-Op1K3QMGD5YGLBqPGnT": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T05:18:32.472Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op1KZP4lO9E475kU8ZT": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T05:20:43.310Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op1gED9qBY-OvVizOYk": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T06:59:45.704Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op1hjxn0kzF5U15gzOQ": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T07:06:21.978Z",
+            "uidCliente": "ryM6ZL9UlPbZoQ9GThLfHXiA7fG3"
+        },
+        "-Op3t21fj3rD-UUMEyuW": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T17:14:44.866Z",
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "3ZkH4RDyldZowIiR89bUpyPQVoY2": {
+            "estado": "pendiente",
+            "fecha": "2026-03-31T04:45:36.620Z",
+            "uidCliente": "3ZkH4RDyldZowIiR89bUpyPQVoY2"
+        },
+        "WSiANv5PBrOS312z1czvJoLbHSf1": {
+            "estado": "pendiente",
+            "fecha": "2026-04-13T19:10:47.436Z",
+            "nombre": "gvgvghvgvg",
+            "timestamp": 1776107447436,
+            "uidCliente": "WSiANv5PBrOS312z1czvJoLbHSf1"
+        }
+    },
+    "-Op1crGfncfBGKiI4JGw": {
+        "estado": "pendiente",
+        "fecha": "Tue Mar 31 06:44:59 GMT 2026",
+        "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+    },
+    "-Opv4MytqoASXqIKll0d": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "pendiente",
+            "fecha": "2026-04-13T18:46:43.088Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776106003088,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "WSiANv5PBrOS312z1czvJoLbHSf1": {
+            "chatStatus": "completed",
+            "estado": "pendiente",
+            "fecha": "2026-04-13T19:08:28.041Z",
+            "nombre": "gvgvghvgvg",
+            "timestamp": 1776107308041,
+            "uidCliente": "WSiANv5PBrOS312z1czvJoLbHSf1"
+        }
+    },
+    "-Oq-6d0TfSHpyIyBbzZo": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatStatus": "completed",
+            "estado": "pendiente",
+            "fecha": "2026-04-12T07:18:20.051Z",
+            "nombre": "Alejandro",
+            "timestamp": 1775978300051,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "rdIh2H9olxgw1nyzdnQaAlQoKMl1": {
+            "estado": "aceptada",
+            "fecha": "2026-04-12T05:34:00.987Z",
+            "nombre": "prueba A",
+            "timestamp": 1775972040987,
+            "uidCliente": "rdIh2H9olxgw1nyzdnQaAlQoKMl1"
+        }
+    },
+    "-Oq-X0PjACxIbcaXBXhM": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatStatus": "completed",
+            "estado": "aceptada",
+            "fecha": "2026-04-13T18:20:50.230Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776104450230,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-Oq7JTxHZNXGcceCUaq1": {
+        "WSiANv5PBrOS312z1czvJoLbHSf1": {
+            "estado": "aceptada",
+            "fecha": "2026-04-13T19:35:12.784Z",
+            "nombre": "gvgvghvgvg",
+            "timestamp": 1776108912784,
+            "uidCliente": "WSiANv5PBrOS312z1czvJoLbHSf1"
+        }
+    },
+    "-Oq7U6bOm-2V8wLBXHtT": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "chatStatus": "completed",
+            "estado": "pendiente",
+            "fecha": "2026-04-13T20:55:21.846Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776113721846,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-Oq83-0w_zHe5uIwiSH3": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "rechazada",
+            "fecha": "2026-04-13T23:14:50.372Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776122090372,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        },
+        "OyGsOHY8b4T7RWXgSfkSyUFoRx93": {
+            "aceptada": false,
+            "estado": "pendiente",
+            "fecha": "2026-04-14 22:00:00",
+            "nombre": "Cliente",
+            "rechazada": false,
+            "uidCliente": "OyGsOHY8b4T7RWXgSfkSyUFoRx93"
+        }
+    },
+    "-Oq8CUmcKHVaYl9BKz4O": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "aceptada",
+            "fecha": "2026-04-14T01:48:06.003Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776131286003,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OqCJlvqK6nxVB9brXHX": {
+        "AHDjr9RTHxXZ1wmtZxA1zsfoToR2": {
+            "estado": "aceptada",
+            "fecha": "2026-04-15T05:33:57.175Z",
+            "nombre": "Paquito",
+            "timestamp": 1776231237175,
+            "uidCliente": "AHDjr9RTHxXZ1wmtZxA1zsfoToR2"
+        },
+        "S1FctDmtqueeGDL3hbE3fn9dYHB3": {
+            "estado": "pendiente",
+            "fecha": "2026-04-15T03:25:21.428Z",
+            "nombre": "MARIANA",
+            "timestamp": 1776223521428,
+            "uidCliente": "S1FctDmtqueeGDL3hbE3fn9dYHB3"
+        }
+    },
+    "-OqE9dVc88Vof5wwyBmF": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "aceptada": false,
+            "estado": "pendiente",
+            "fecha": "2026-04-14 21:56:58",
+            "nombre": "Cliente",
+            "rechazada": false,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OqEeOyLy7ycYubsoZXm": {
+        "AHDjr9RTHxXZ1wmtZxA1zsfoToR2": {
+            "aceptada": false,
+            "estado": "pendiente",
+            "fecha": "2026-04-15 00:08:45",
+            "nombre": "Cliente",
+            "rechazada": false,
+            "uidCliente": "AHDjr9RTHxXZ1wmtZxA1zsfoToR2"
+        },
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "aceptada",
+            "fecha": "2026-04-15T05:43:07.400Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776231787400,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OqH4RFx_mwENUkeOqG7": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "aceptada": false,
+            "estado": "pendiente",
+            "fecha": "2026-04-15 12:57:28",
+            "nombre": "Cliente",
+            "rechazada": false,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OqH6Y5s8BEdnYFsIgNF": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "pendiente",
+            "fecha": "2026-04-17T19:22:38.273Z",
+            "nombre": "Alejandro",
+            "timestamp": 1776453758273,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OqH9we5yPYTxMV5r57I": {
+        "FucHYL4cZRZwYMAgJy9sGirxqKL2": {
+            "estado": "pendiente",
+            "fecha": "2026-07-29T06:54:10.400Z",
+            "nombre": "Alejandro",
+            "timestamp": 1785308050400,
+            "uidCliente": "FucHYL4cZRZwYMAgJy9sGirxqKL2"
+        }
+    },
+    "-OykKx18z_vV7n3QT98n": {
+        "Tu4lsC8XC0fn8adwJQXWVYNINRA3": {
+            "estado": "aceptada",
+            "fecha": "2026-07-30T00:47:10.162Z",
+            "nombre": "Ana Sofía Gómez",
+            "timestamp": 1785372430163,
+            "uidCliente": "Tu4lsC8XC0fn8adwJQXWVYNINRA3"
+        }
+    },
+    "-OygdRcxJzTZm27Irtsm": {
+        "usr_59f79338448d458b1d06": {
+            "uidCliente": "usr_59f79338448d458b1d06",
+            "nombre": "ejemplo",
+            "fecha": "2026-11-09T06:35:43.981Z",
+            "estado": "pendiente",
+            "timestamp": 1794206143981
+        }
+    },
+    "-Mgo0599025001b67711": {
+        "usr_59f79338448d458b1d06": {
+            "uidCliente": "usr_59f79338448d458b1d06",
+            "nombre": "ejemplo",
+            "fecha": "2026-11-09T19:52:56.485Z",
+            "estado": "pendiente",
+            "timestamp": 1794253976485
+        }
+    },
+    "test_item_approved_1": {
+        "usr_59f79338448d458b1d06": {
+            "uidCliente": "usr_59f79338448d458b1d06",
+            "nombre": "ejemplo",
+            "fecha": "2026-11-09T19:52:46.136Z",
+            "estado": "pendiente",
+            "timestamp": 1794253966136
+        }
+    }
+}

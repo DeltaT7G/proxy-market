@@ -1,0 +1,4 @@
+# Bloquear acceso web directo a credenciales y esquema SQL
+<FilesMatch "^(config\.php|db\.php|.*\.sql)$">
+    Require all denied
+</FilesMatch>

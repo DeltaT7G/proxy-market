@@ -1,0 +1,28 @@
+# ==============================================================================
+# PROXY MARKETPLACE - BLUEPRINT DE DESPLIEGUE EN RENDER (PLAN GRATUITO)
+# ==============================================================================
+services:
+  - type: web
+    name: proxymarket-fase3
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health_status.php
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        value: ProxyMarket
+      - key: DB_USER
+        value: usr_app_proxy
+      - key: DB_PASS
+        sync: false
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: ProxyMarket
+      - key: MONGO_STRICT_CLOUD
+        value: "1"

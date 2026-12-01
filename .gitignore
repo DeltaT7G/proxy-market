@@ -1,0 +1,25 @@
+# ==============================================================================
+# PROXY MARKETPLACE - ARCHIVOS EXCLUIDOS DEL REPOSITORIO (RETO 4.2)
+# ==============================================================================
+# Credenciales, variables de entorno y configuraciones sensibles locales
+.env
+.env.*
+!.env.example
+database/config.local.php
+
+# Archivos temporales de pruebas, sesiones y logs
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.log
+tmp/
+.phpunit.result.cache
+
+# Espejos locales en tiempo de ejecución (no son la base en la nube)
+.agents/
+
+# Dependencias externas / SO
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,281 @@
+<?php
+$headerLogoTarget = 'index.php';
+if (session_status() === PHP_SESSION_NONE) {
+    if (!empty(sys_get_temp_dir()) && is_writable(sys_get_temp_dir())) {
+        @ini_set('session.save_path', sys_get_temp_dir());
+    }
+    @session_start();
+}
+if (!empty($_SESSION['user_rol'])) {
+    $headerLogoTarget = ($_SESSION['user_rol'] === 'proveedor') ? 'muro_publicaciones.php' : 'muro_cliente.php';
+}
+?>
+<script>
+    // Inmediata aplicación del tema para evitar parpadeo
+    if (localStorage.getItem('theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+    }
+</script>
+<script src="cart.js"></script>
+
+<header
+    class="flex items-center justify-between px-8 py-5 bg-gradient-to-r from-[#1e3a8a] via-[#2563eb] to-[#1e3a8a] dark:from-[#020617] dark:via-[#0f172a] dark:to-[#020617] transition shadow-lg sticky top-0 z-50">
+    <div class="flex items-center gap-4">
+        <button type="button" id="backArrowHeader" class="text-white hover:scale-110 hidden focus:outline-none focus:ring-2 focus:ring-white rounded p-1 transition"
+            onclick="window.history.back()" aria-label="Regresar a la página anterior">
+            <i class="fas fa-arrow-left text-2xl" aria-hidden="true"></i>
+        </button>
+        <a href="<?= $headerLogoTarget ?>" id="logoLinkHeader" title="Ir a mi muro principal" aria-label="Proxy Marketplace - Ir al muro correspondiente a tu cuenta">
+            <img src="logo_proxy_comp.svg" class="h-12 w-auto object-contain" alt="Logotipo de Proxy Marketplace">
+        </a>
+    </div>
+
+    <form id="searchFormHeader" role="search" class="relative w-1/3 max-w-xl hidden" onsubmit="event.preventDefault(); window.location.href = 'muro_cliente.php?q=' + encodeURIComponent(document.getElementById('searchInputHeader').value.trim());">
+        <label for="searchInputHeader" class="sr-only">Buscar productos o servicios</label>
+        <input id="searchInputHeader" type="search" placeholder="Buscar productos o servicios..." aria-label="Buscar productos o servicios"
+            class="w-full rounded-xl py-2 pl-4 pr-10 text-lg text-white placeholder-blue-300 bg-white/10 backdrop-blur-md border border-white/20 focus:outline-none focus:ring-2 focus:ring-white/40 transition shadow-sm">
+        <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 text-white hover:scale-110 transition focus:outline-none focus:ring-2 focus:ring-white rounded p-1" aria-label="Realizar búsqueda">
+            <i class="fas fa-search text-xl" aria-hidden="true"></i>
+        </button>
+    </form>
+
+    <div class="flex items-center gap-6 text-white">
+        <a href="login.php" id="loginHeaderBtn"
+            class="hidden bg-white text-blue-600 px-4 py-2 rounded-lg font-bold hover:bg-blue-50 transition shadow-md whitespace-nowrap focus:outline-none focus:ring-2 focus:ring-blue-300" aria-label="Iniciar sesión en Proxy">
+            Iniciar sesión
+        </a>
+
+        <!-- ICONO DE CARRITO DE COMPRAS -->
+        <a href="carrito.php" id="cartHeader" class="relative hover:scale-110 transition flex items-center justify-center p-1 focus:outline-none focus:ring-2 focus:ring-white rounded" title="Mi Carrito de Compras" aria-label="Ver carrito de compras">
+            <i class="fas fa-shopping-cart text-2xl cursor-pointer" aria-hidden="true"></i>
+            <span id="cartBadge" aria-live="polite"
+                class="hidden absolute -top-2 -right-2.5 bg-amber-500 text-white px-1.5 rounded-full border-2 border-[#1e3a8a] dark:border-[#020617] min-w-[20px] h-[20px] flex items-center justify-center text-[10px] font-black shadow-lg">0</span>
+        </a>
+
+        <!-- NOTIFICACIONES -->
+        <div class="relative" id="notificationsWrapper">
+            <button type="button" class="relative text-white hover:scale-110 focus:outline-none focus:ring-2 focus:ring-white rounded p-1" onclick="toggleNotifications(event)"
+                id="notificationsHeader" aria-label="Notificaciones" aria-expanded="false" aria-haspopup="true">
+                <i class="fas fa-bell text-2xl" id="bellIcon" aria-hidden="true"></i>
+                <span id="notificationBadge" aria-live="polite"
+                    class="hidden absolute -top-1 -right-1 bg-red-600 text-white px-1.5 rounded-full border-2 border-white min-w-[20px] h-[20px] flex items-center justify-center text-xs font-bold">0</span>
+            </button>
+            <div id="notificationDropdown" role="region" aria-label="Lista de notificaciones"
+                class="hidden absolute right-0 mt-2 w-80 bg-white text-black dark:bg-[#1e293b] dark:text-white rounded-xl shadow-2xl z-50 border border-gray-100 dark:border-slate-700 overflow-hidden">
+                <div
+                    class="p-3 font-bold border-b border-gray-200 dark:border-slate-600 bg-gray-50 dark:bg-slate-800/50 flex justify-between items-center">
+                    <span>Notificaciones</span>
+                </div>
+                <div id="notificationsList" class="max-h-80 overflow-y-auto">
+                    <div class="p-4 text-center text-gray-400">No tienes notificaciones</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERFIL & MENU -->
+        <a href="perfil_cliente.php" id="profileLink" title="Mi Perfil" aria-label="Ir a mi perfil" class="focus:outline-none focus:ring-2 focus:ring-white rounded p-1">
+            <i class="fas fa-user-circle text-2xl cursor-pointer hover:scale-110" aria-hidden="true"></i>
+        </a>
+        <button type="button" id="barsIconHeader" class="text-white hover:scale-110 cursor-pointer focus:outline-none focus:ring-2 focus:ring-white rounded p-1 transition"
+            onclick="toggleSidebar()" title="Menú lateral" aria-label="Abrir menú lateral de navegación">
+            <i class="fas fa-bars text-2xl" aria-hidden="true"></i>
+        </button>
+    </div>
+</header>
+
+<script type="module">
+    import { auth, onAuthStateChanged, signOut, database, ref, get, child } from './firebase-config.js';
+    import { escucharNotificaciones, marcarLeida } from './utils-notificaciones.js';
+
+    // Función universal de cierre de sesión
+    window.logout = async () => {
+        try {
+            await fetch('api/auth.php?action=logout');
+        } catch (e) {}
+        try {
+            if (typeof signOut === 'function' && auth) {
+                await signOut(auth);
+            }
+        } catch (e) {}
+        window.location.href = 'index.php';
+    };
+
+    // Sincronizar dinámicamente el destino del logo al muro respectivo
+    async function syncLogoDestination() {
+        const logoLink = document.getElementById('logoLinkHeader');
+        if (!logoLink) return;
+
+        try {
+            const resp = await fetch('api/auth.php?action=session_status');
+            if (resp.ok) {
+                const data = await resp.json();
+                if (data.logged_in && data.user) {
+                    const rol = data.user.rol || 'cliente';
+                    logoLink.href = (rol === 'proveedor') ? 'muro_publicaciones.php' : 'muro_cliente.php';
+                    const prof = document.getElementById('profileLink');
+                    if (prof) {
+                        prof.href = (rol === 'proveedor') ? 'perfil_proveedor.php' : 'perfil_cliente.php';
+                    }
+                    return;
+                }
+            }
+        } catch (e) {}
+    }
+    syncLogoDestination();
+
+    onAuthStateChanged(auth, async (user) => {
+        const logoLink = document.getElementById('logoLinkHeader');
+        if (user) {
+            try {
+                const snap = await get(child(ref(database), `users/${user.uid}`));
+                if (snap.exists()) {
+                    const u = snap.val();
+                    const rol = u.rol || u.userType || 'cliente';
+                    if (logoLink) {
+                        logoLink.href = (rol === 'proveedor') ? 'muro_publicaciones.php' : 'muro_cliente.php';
+                    }
+                    const prof = document.getElementById('profileLink');
+                    if (prof) {
+                        prof.href = (rol === 'proveedor') ? 'perfil_proveedor.php' : 'perfil_cliente.php';
+                    }
+                } else if (logoLink && logoLink.getAttribute('href') === 'index.php') {
+                    logoLink.href = 'muro_cliente.php';
+                }
+            } catch (e) {
+                if (logoLink && logoLink.getAttribute('href') === 'index.php') {
+                    logoLink.href = 'muro_cliente.php';
+                }
+            }
+
+            escucharNotificaciones(user.uid, (notifs, unreadCount) => {
+                const badge = document.getElementById('notificationBadge');
+                const list = document.getElementById('notificationsList');
+
+                if (unreadCount > 0) {
+                    badge.innerText = unreadCount;
+                    badge.classList.remove('hidden');
+                } else {
+                    badge.classList.add('hidden');
+                }
+
+                if (notifs.length > 0) {
+                    list.innerHTML = '';
+                    notifs.forEach(n => {
+                        const item = document.createElement('div');
+                        const isRead = n.leido;
+                        item.className = `p-4 border-b border-gray-100 dark:border-slate-700 cursor-pointer transition ${isRead ? 'opacity-80 bg-gray-50/50 dark:bg-slate-800/20' : 'bg-blue-50/30 dark:bg-blue-900/10 border-l-4 border-l-blue-500 text-black dark:text-white'}`;
+                        item.setAttribute('role', 'button');
+                        item.setAttribute('tabindex', '0');
+                        item.innerHTML = `
+                            <div class="flex flex-col gap-1 text-left">
+                                <p class="text-sm ${isRead ? '' : 'font-bold'}">${n.mensaje}</p>
+                                <span class="text-xs opacity-70">${new Date(n.timestamp).toLocaleString()}</span>
+                            </div>
+                        `;
+                        item.onclick = async (e) => {
+                            e.stopPropagation();
+                            if (!isRead) await marcarLeida(user.uid, n.id);
+                            if (n.link && n.link !== '#') window.location.href = n.link;
+                        };
+                        item.onkeydown = (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                item.click();
+                            }
+                        };
+                        list.appendChild(item);
+                    });
+                } else {
+                    list.innerHTML = '<div class="p-4 text-center text-gray-500">No tienes notificaciones</div>';
+                }
+            });
+        }
+    });
+
+    window.toggleNotifications = function (event) {
+        event.stopPropagation();
+        const dropdown = document.getElementById('notificationDropdown');
+        const trigger = document.getElementById('notificationsHeader');
+        if (dropdown) {
+            const isHidden = dropdown.classList.toggle('hidden');
+            if (trigger) trigger.setAttribute('aria-expanded', !isHidden);
+        }
+    };
+
+    document.addEventListener('click', (e) => {
+        const dropdown = document.getElementById('notificationDropdown');
+        const trigger = document.getElementById('notificationsHeader');
+        if (dropdown && trigger && !trigger.contains(e.target)) {
+            dropdown.classList.add('hidden');
+            trigger.setAttribute('aria-expanded', 'false');
+        }
+
+        // Cierre de sidebar al hacer clic fuera
+        const sidebar = document.getElementById('sidebar');
+        const barsIcon = document.getElementById('barsIconHeader');
+        if (sidebar && barsIcon && !sidebar.contains(e.target) && !barsIcon.contains(e.target)) {
+            sidebar.classList.add('translate-x-full');
+        }
+    });
+
+    // Inyectar links del Marketplace en el Sidebar lateral
+    function injectMarketplaceSidebarLinks() {
+        const sidebar = document.getElementById('sidebar');
+        if (!sidebar) return;
+        if (sidebar.querySelector('#sidebar-cart-link')) return;
+
+        const navGroup = document.createElement('div');
+        navGroup.id = 'sidebar-marketplace-links';
+        navGroup.className = 'border-t border-b border-white/10 py-3 my-3 space-y-2';
+        navGroup.innerHTML = `
+            <a href="carrito.php" id="sidebar-cart-link" class="w-full flex items-center gap-3 hover:bg-white/10 p-3 rounded-xl transition text-left text-white no-underline font-medium focus:ring-2 focus:ring-white">
+                <i class="fas fa-shopping-cart text-amber-400" aria-hidden="true"></i>
+                <span class="text-sm">Mi Carrito de Compras</span>
+            </a>
+            <a href="perfil_cliente.php?tab=comprobantes" id="sidebar-tickets-link" class="w-full flex items-center gap-3 hover:bg-white/10 p-3 rounded-xl transition text-left text-white no-underline font-medium focus:ring-2 focus:ring-white">
+                <i class="fas fa-file-invoice-dollar text-emerald-400" aria-hidden="true"></i>
+                <span class="text-sm">Mis Comprobantes y Tickets</span>
+            </a>
+        `;
+
+        const logoutBtn = sidebar.querySelector('button[onclick*="logout"]');
+        if (logoutBtn && logoutBtn.parentNode) {
+            logoutBtn.parentNode.insertBefore(navGroup, logoutBtn);
+        } else {
+            const container = sidebar.querySelector('nav') || sidebar.querySelector('.space-y-6') || sidebar.querySelector('.space-y-8') || sidebar;
+            container.appendChild(navGroup);
+        }
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', injectMarketplaceSidebarLinks);
+    } else {
+        injectMarketplaceSidebarLinks();
+    }
+
+    // Header Page Visibility Logic
+    const simplePages = ['index.php', 'inicio.php', 'login.php', 'registro_cliente.php', 'registro_proveedor.php'];
+    const currentPage = window.location.pathname.split('/').pop() || 'index.php';
+
+    if (simplePages.includes(currentPage)) {
+        document.getElementById('backArrowHeader')?.classList.add('hidden');
+        document.getElementById('searchFormHeader')?.classList.add('hidden');
+        document.getElementById('cartHeader')?.classList.add('hidden');
+        document.getElementById('notificationsWrapper')?.classList.add('hidden');
+        document.getElementById('profileLink')?.classList.add('hidden');
+        document.getElementById('barsIconHeader')?.classList.add('hidden');
+        document.getElementById('loginHeaderBtn')?.classList.remove('hidden');
+    } else {
+        document.getElementById('backArrowHeader')?.classList.remove('hidden');
+        document.getElementById('searchFormHeader')?.classList.remove('hidden');
+        document.getElementById('cartHeader')?.classList.remove('hidden');
+        document.getElementById('notificationsWrapper')?.classList.remove('hidden');
+        document.getElementById('profileLink')?.classList.remove('hidden');
+        document.getElementById('barsIconHeader')?.classList.remove('hidden');
+        document.getElementById('loginHeaderBtn')?.classList.add('hidden');
+    }
+
+    // Actualizar badge inmediatamente si cart.js está disponible
+    if (typeof window.updateCartBadge === 'function') {
+        window.updateCartBadge();
+    }
+</script>
